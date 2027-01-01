@@ -1,42 +1,42 @@
 {
- "generated": "2026-11-02T18:10:08+00:00",
- "active_isins": 2282,
- "ask_eligible_isins": 2282,
- "mapped_isins": 2282,
- "with_prices": 2282,
- "coverage_pct": 100.0,
+ "generated": "2027-01-01T15:58:07+00:00",
+ "active_isins": 2310,
+ "ask_eligible_isins": 2310,
+ "mapped_isins": 2376,
+ "with_prices": 2376,
+ "coverage_pct": 102.9,
  "history": {
-  "min_1y": 1930,
-  "min_3y": 1530,
-  "min_5y": 1194,
-  "min_10y": 649
+  "min_1y": 2004,
+  "min_3y": 1550,
+  "min_5y": 1228,
+  "min_10y": 657
  },
  "by_source": {
-  "nordnet": 992,
-  "nordnet,yahoo_search": 818,
-  "yahoo_search": 425,
+  "nordnet": 1025,
+  "nordnet,yahoo_search": 873,
+  "yahoo_search": 431,
   "openfigi": 43,
   "yahoo_search,openfigi": 4
  },
  "by_suffix": {
-  ".DE": 1805,
-  ".L": 194,
-  ".PA": 106,
+  ".DE": 1890,
+  ".L": 196,
+  ".PA": 107,
   ".AS": 71,
-  ".MI": 52,
+  ".MI": 55,
   ".SW": 24,
+  ".ST": 13,
   ".LU": 10,
-  ".ST": 10,
   ".F": 7,
   ".SI": 1,
   ".IL": 1,
   ".CO": 1
  },
- "last_price_date": "2026-11-02",
+ "last_price_date": "2026-12-31",
  "cleaning": {
-  "isins_with_removed_points": 133,
-  "removed_points": 982,
-  "isins_trimmed": 128,
-  "trimmed_points": 93887
+  "isins_with_removed_points": 135,
+  "removed_points": 988,
+  "isins_trimmed": 131,
+  "trimmed_points": 104454
  }
 }

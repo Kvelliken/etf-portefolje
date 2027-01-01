@@ -1,63 +1,63 @@
 {
- "built_at": "2026-11-02T18:10:24+00:00",
- "n_isins": 2282,
- "n_with_prices": 2282,
+ "built_at": "2027-01-01T15:58:31+00:00",
+ "n_isins": 2310,
+ "n_with_prices": 2310,
  "n_periods": 60,
  "te_frequency": "ME",
  "te_threshold": 0.01,
- "n_clusters": 1496,
- "n_multi_member_clusters": 313,
- "n_eligible": 1157,
- "n_representatives": 728,
+ "n_clusters": 1509,
+ "n_multi_member_clusters": 326,
+ "n_eligible": 1172,
+ "n_representatives": 754,
  "threshold_sensitivity": {
   "0.0050": {
-   "clusters": 1741,
-   "clusters_with_eligible": 882,
-   "multi_member_clusters": 270
+   "clusters": 1760,
+   "clusters_with_eligible": 905,
+   "multi_member_clusters": 278
   },
   "0.0075": {
-   "clusters": 1603,
-   "clusters_with_eligible": 802,
-   "multi_member_clusters": 303
+   "clusters": 1619,
+   "clusters_with_eligible": 826,
+   "multi_member_clusters": 318
   },
   "0.0100": {
-   "clusters": 1496,
-   "clusters_with_eligible": 728,
-   "multi_member_clusters": 313
+   "clusters": 1509,
+   "clusters_with_eligible": 754,
+   "multi_member_clusters": 326
   },
   "0.0125": {
-   "clusters": 1410,
-   "clusters_with_eligible": 677,
-   "multi_member_clusters": 305
+   "clusters": 1425,
+   "clusters_with_eligible": 701,
+   "multi_member_clusters": 317
   }
  },
  "acceptance": [
   {
    "test": "Alle MSCI Korea-ETF-er i samme klynge",
-   "ok": true,
+   "ok": false,
    "members": [
-    "IE00B0M63391 iShares MSCI Korea UCITS ETF USD (Dist) (klynge 102)",
-    "LU0292100046 Xtrackers MSCI Korea UCITS ETF 1C (klynge 102)",
-    "LU1900066975 Amundi MSCI Korea UCITS ETF Acc (klynge 102)"
+    "IE00B0M63391 iShares MSCI Korea UCITS ETF USD (Dist) (klynge 231)",
+    "LU0292100046 Xtrackers MSCI Korea UCITS ETF 1C (klynge 1309)",
+    "LU1900066975 Amundi MSCI Korea UCITS ETF Acc (klynge 231)"
    ],
    "pairwise_te_pct": [
-    "IE00B0M63391/LU0292100046: 0.80 % (60 mnd)",
+    "IE00B0M63391/LU0292100046: 46.55 % (60 mnd)",
     "IE00B0M63391/LU1900066975: 0.72 % (60 mnd)",
-    "LU0292100046/LU1900066975: 0.86 % (60 mnd)"
+    "LU0292100046/LU1900066975: 46.63 % (60 mnd)"
    ]
   },
   {
    "test": "Alle MSCI Taiwan-ETF-er i samme klynge",
-   "ok": true,
+   "ok": false,
    "members": [
-    "IE00B0M63623 iShares MSCI Taiwan UCITS ETF USD (Dist) (klynge 103)",
-    "LU0292109187 Xtrackers MSCI Taiwan UCITS ETF 1C (klynge 103)",
-    "LU2928641757 Xtrackers MSCI Taiwan UCITS ETF (klynge 103)"
+    "IE00B0M63623 iShares MSCI Taiwan UCITS ETF USD (Dist) (klynge 232)",
+    "LU0292109187 Xtrackers MSCI Taiwan UCITS ETF 1C (klynge 1324)",
+    "LU2928641757 Xtrackers MSCI Taiwan UCITS ETF (klynge 232)"
    ],
    "pairwise_te_pct": [
-    "IE00B0M63623/LU0292109187: 0.53 % (60 mnd)",
-    "IE00B0M63623/LU2928641757: 0.58 % (22 mnd)",
-    "LU0292109187/LU2928641757: 0.40 % (22 mnd)"
+    "IE00B0M63623/LU0292109187: 41.27 % (60 mnd)",
+    "IE00B0M63623/LU2928641757: 0.56 % (24 mnd)",
+    "LU0292109187/LU2928641757: 65.20 % (24 mnd)"
    ]
   },
   {
@@ -68,7 +68,7 @@
   {
    "test": "iShares Core S&P 500 vs Core MSCI World i ulike klynger",
    "ok": true,
-   "te_pct": 2.86,
+   "te_pct": 2.75,
    "weeks": 60
   }
  ],
@@ -76,48 +76,6 @@
   "divergent_names_in_cluster": [
    {
     "cluster_id": 1,
-    "min_name_similarity": 0.0,
-    "names": [
-     "iShares eb.rexx Government Germany 0-1yr UCITS ETF (DE) EUR (Dist)",
-     "Amundi EUR Overnight Return UCITS ETF Acc",
-     "Amundi ETF Govies 0-6 Months Euro Investment Grade UCITS ETF DR",
-     "iShares € Cash UCITS ETF EUR (Acc)",
-     "iShares € Govt Bond 0-3 month UCITS ETF EUR (Acc)",
-     "iShares € Govt Bond 0-3 month UCITS ETF EUR (Dist)",
-     "iShares € UltraShort Bond ESG SRI UCITS ETF EUR (Acc)",
-     "iShares € Floating Rate Bond Advanced UCITS ETF EUR (Acc)",
-     "iShares € AAA CLO Active UCITS ETF EUR (Acc)",
-     "iShares € Ultrashort Bond UCITS ETF EUR (Acc)",
-     "Franklin Euro Short Maturity UCITS ETF (Acc)",
-     "Invesco EUR AAA CLO UCITS ETF Dist",
-     "State Street Blackstone Euro AAA CLO UCITS ETF (Acc)",
-     "iShares € Govt Bond 0-1yr UCITS ETF EUR (Acc)",
-     "Invesco EUR AAA CLO UCITS ETF Acc",
-     "L&G Corporate Bond ex-Banks Higher Ratings 0-2Y UCITS ETF - EUR Hedged Acc",
-     "Invesco Euro Cash 3 Months UCITS ETF Acc",
-     "iShares € Govt Bond 0-1yr UCITS ETF EUR (Dist)",
-     "iShares € Ultrashort Bond UCITS ETF EUR (Dist)",
-     "JPM EUR Ultra-Short Income UCITS ETF - EUR (acc)",
-     "iShares $ Floating Rate Bond UCITS ETF EUR Hedged (Dist)",
-     "iShares € Floating Rate Bond Advanced UCITS ETF EUR (Dist)",
-     "Franklin Euro Short Maturity UCITS ETF (Dis)",
-     "iShares € UltraShort Bond ESG SRI UCITS ETF EUR (Dist)",
-     "Invesco US Treasury Bond 0-1 Year UCITS ETF EUR Hdg Acc",
-     "Xtrackers II EUR Overnight Rate Swap UCITS ETF 1C",
-     "Xtrackers II EUR Overnight Rate Swap UCITS ETF 1D",
-     "Xtrackers II Italy Government Bond 0-1 Swap UCITS ETF 1C",
-     "Amundi USD Floating Rate Corporate Bond ESG UCITS ETF EUR Hedged Acc",
-     "Amundi EUR Floating Rate Corporate Bond ESG UCITS ETF Acc",
-     "Amundi Smart Overnight Return UCITS ETF Dist",
-     "Amundi US Treasury Bond 0-1Y UCITS ETF EUR Hedged Acc",
-     "Amundi Prime Euro Gov Bonds 0-1y UCITS ETF DR (C)",
-     "Amundi EUR Corporate Bond 0-1Y ESG UCITS ETF DR (C)",
-     "Xtrackers II Eurozone Government Bond 0-1 UCITS ETF 1C",
-     "Xtrackers II Germany Government Bond 0-1 UCITS ETF"
-    ]
-   },
-   {
-    "cluster_id": 2,
     "min_name_similarity": 0.0,
     "names": [
      "iShares € Corp Bond ex-Financials UCITS ETF EUR (Acc)",
@@ -130,7 +88,6 @@
      "iShares € Corp Bond ESG SRI UCITS ETF EUR (Acc)",
      "iShares iBonds Dec 2030 Term € Corp UCITS ETF EUR (Dist)",
      "Vanguard ESG EUR Corporate Bond UCITS ETF - (EUR) Acc",
-     "iShares € Corp Bond ESG Paris-Aligned Climate UCITS ETF EUR (Acc)",
      "Invesco BulletShares 2030 EUR Corporate Bond UCITS ETF Dist",
      "JPM EUR IG Corporate Bond Active UCITS ETF - EUR (dist)",
      "iShares € Corp Bond ESG Paris-Aligned Climate UCITS ETF EUR (Dist)",
@@ -138,6 +95,7 @@
      "iShares Core € Corp Bond UCITS ETF EUR (Dist)",
      "SPDR Bloomberg Euro Corporate Bond UCITS ETF (Dist)",
      "iShares € Corp Bond ex-Financials UCITS ETF EUR (Dist)",
+     "iShares Core € Corp Bond UCITS ETF EUR (Acc)",
      "Invesco EUR IG Corporate Bond ESG UCITS ETF Dist",
      "JPM EUR Corporate Bond Research Enhanced Index (ESG) UCITS ETF - EUR (acc)",
      "Vanguard EUR Corporate Bond UCITS ETF - (EUR) Acc",
@@ -156,34 +114,38 @@
     ]
    },
    {
-    "cluster_id": 3,
+    "cluster_id": 2,
     "min_name_similarity": 0.0,
     "names": [
-     "iShares eb.rexx Government Germany 1.5-2.5yr UCITS ETF (DE) EUR (Dist)",
-     "Vanguard EUR Eurozone Government 1-3 Year Bond UCITS ETF - EUR Accumulating",
-     "iShares € Corp Bond 0-3Yr ESG SRI UCITS ETF EUR (Acc)",
-     "Vanguard EUR Eurozone Government 1-3 Year Bond UCITS ETF - EUR Distributing",
-     "SPDR Bloomberg 0-3 Year Euro Corporate Bond UCITS ETF (Acc)",
-     "iShares € Govt Bond 1-3yr UCITS ETF EUR (Dist)",
-     "SPDR Bloomberg 1-3 Year Euro Government Bond UCITS ETF (Dist)",
-     "SPDR Bloomberg SASB 0-3 Year Euro Corporate ESG UCITS ETF (Acc)",
-     "SPDR Bloomberg 0-3 Year Euro Corporate Bond UCITS ETF (Dist)",
-     "Invesco Euro Government Bond 1-3 Year UCITS ETF Dist",
-     "JPM BetaBuilders EUR Govt Bond 1-3 yr UCITS ETF - EUR (acc)",
-     "iShares € Corp Bond 0-3Yr ESG SRI UCITS ETF EUR (Dist)",
-     "Xtrackers II Eurozone Government Bond 1-3 UCITS ETF 1C",
-     "Xtrackers II Germany Government Bond 1-3 UCITS ETF 1D",
-     "Xtrackers II Eurozone Government Bond 1-3 UCITS ETF 1D",
-     "Xtrackers II iBoxx Eurozone Government Bond Yield Plus 1-3 UCITS ETF 1C",
-     "Amundi Euro Government Bond 1-3Y UCITS ETF Acc",
-     "Amundi Euro Government Bond 1-3Y UCITS ETF Dist",
-     "Amundi Euro Highest Rated Macro-Weighted Government Bond 1-3Y UCITS ETF Acc",
-     "Amundi EUR Corporate Bond 0-3Y ESG UCITS ETF DR (C)",
-     "Xtrackers II iBoxx Eurozone Government Bond Yield Plus 1-3 UCITS ETF"
+     "iShares € Germany Govt Bond 0-1yr UCITS ETF (DE) EUR (Dist)",
+     "Amundi EUR Overnight Return UCITS ETF Acc",
+     "Amundi ETF Govies 0-6 Months Euro Investment Grade UCITS ETF DR",
+     "Vanguard EUR Cash UCITS ETF - (EUR) Distributing",
+     "Xtrackers Floating Rate Notes Active UCITS ETF 1C",
+     "iShares € Cash UCITS ETF EUR (Acc)",
+     "iShares € Govt Bond 0-3 month UCITS ETF EUR (Acc)",
+     "iShares € Govt Bond 0-3 month UCITS ETF EUR (Dist)",
+     "iShares € UltraShort Bond ESG SRI UCITS ETF EUR (Acc)",
+     "Vanguard EUR Cash UCITS ETF - (EUR) Accumulating",
+     "iShares € Govt Bond 0-1yr UCITS ETF EUR (Acc)",
+     "Invesco EUR Overnight Return Swap UCITS ETF Acc",
+     "Invesco Euro Cash 3 Months UCITS ETF Acc",
+     "iShares € Govt Bond 0-1yr UCITS ETF EUR (Dist)",
+     "iShares € UltraShort Bond ESG SRI UCITS ETF EUR (Dist)",
+     "Xtrackers II EUR Overnight Rate Swap UCITS ETF 1C",
+     "Xtrackers II EUR Overnight Rate Swap UCITS ETF 1D",
+     "Xtrackers II Italy Government Bond 0-1 Swap UCITS ETF 1C",
+     "Amundi EUR Corporate Bond 0-1Y ESG UCITS ETF DR (D)",
+     "Amundi Smart Overnight Return UCITS ETF Dist",
+     "Amundi Prime Euro Gov Bonds 0-1y UCITS ETF DR (C)",
+     "Amundi EUR Corporate Bond 0-1Y ESG UCITS ETF DR (C)",
+     "Xtrackers II Eurozone Government Bond 0-1 UCITS ETF 1C",
+     "Xtrackers II Germany Government Bond 0-1 UCITS ETF",
+     "Amundi EUR Cash Active UCITS ETF Acc"
     ]
    },
    {
-    "cluster_id": 4,
+    "cluster_id": 3,
     "min_name_similarity": 0.14,
     "names": [
      "iShares STOXX Europe 600 UCITS ETF (DE) EUR (Dist)",
@@ -209,11 +171,12 @@
     ]
    },
    {
-    "cluster_id": 5,
+    "cluster_id": 4,
     "min_name_similarity": 0.0,
     "names": [
-     "Invesco EUR Government and Related Green Transition UCITS ETF Acc",
-     "Invesco EUR Government and Related Green Transition UCITS ETF Dist",
+     "JPM EUR Government Bond Active UCITS ETF - EUR (dist)",
+     "iShares Core € Govt Bond UCITS ETF EUR (Acc)",
+     "JPM EUR Government Bond Active UCITS ETF - EUR (acc)",
      "SPDR Bloomberg Euro Government Bond UCITS ETF (Dist)",
      "iShares Spain Govt Bond UCITS ETF EUR (Dist)",
      "iShares Core € Govt Bond UCITS ETF EUR (Dist)",
@@ -226,10 +189,33 @@
      "Xtrackers II Eurozone Government Bond UCITS ETF 1D",
      "Amundi Euro Government Bond UCITS ETF Acc",
      "Amundi Euro Government Tilted Green Bond UCITS ETF Acc",
+     "Amundi Govt Bond Lowest Rated Euro Investment Grade UCITS ETF DR - EUR (C)",
      "Amundi Euro Government Bond UCITS ETF Dist",
      "Amundi Prime Euro Govies UCITS ETF DR (D)",
      "Amundi Prime Euro Govies UCITS ETF DR (C)",
      "Xtrackers II Eurozone Government Bond ESG Tilted UCITS ETF 1D"
+    ]
+   },
+   {
+    "cluster_id": 5,
+    "min_name_similarity": 0.14,
+    "names": [
+     "iShares € Germany Govt Bond 1-3yr UCITS ETF (DE) EUR (Dist)",
+     "Vanguard EUR Eurozone Government 1-3 Year Bond UCITS ETF - EUR Accumulating",
+     "Vanguard EUR Eurozone Government 1-3 Year Bond UCITS ETF - EUR Distributing",
+     "iShares € Govt Bond 1-3yr UCITS ETF EUR (Dist)",
+     "SPDR Bloomberg 1-3 Year Euro Government Bond UCITS ETF (Dist)",
+     "Invesco Euro Government Bond 1-3 Year UCITS ETF Dist",
+     "JPM BetaBuilders EUR Govt Bond 1-3 yr UCITS ETF - EUR (acc)",
+     "Xtrackers II Eurozone Government Bond 1-3 UCITS ETF 1C",
+     "Xtrackers II Germany Government Bond 1-3 UCITS ETF 1D",
+     "Xtrackers II Eurozone Government Bond 1-3 UCITS ETF 1D",
+     "Xtrackers II iBoxx Eurozone Government Bond Yield Plus 1-3 UCITS ETF 1C",
+     "Amundi Euro Government Bond 1-3Y UCITS ETF Acc",
+     "Amundi Euro Government Bond 1-3Y UCITS ETF Dist",
+     "Amundi Euro Highest Rated Macro-Weighted Government Bond 1-3Y UCITS ETF Acc",
+     "Xtrackers II iBoxx Eurozone Government Bond Yield Plus 1-3 UCITS ETF",
+     "Xtrackers II Eurozone Government Bond 1-3 ESG Tilted UCITS ETF 1C"
     ]
    },
    {
@@ -256,6 +242,28 @@
    },
    {
     "cluster_id": 7,
+    "min_name_similarity": 0.0,
+    "names": [
+     "iShares € Floating Rate Bond Advanced UCITS ETF EUR (Acc)",
+     "iShares € AAA CLO Active UCITS ETF EUR (Acc)",
+     "iShares € Ultrashort Bond UCITS ETF EUR (Acc)",
+     "Franklin Euro Short Maturity UCITS ETF (Acc)",
+     "Invesco EUR AAA CLO UCITS ETF Dist",
+     "State Street Blackstone Euro AAA CLO UCITS ETF (Acc)",
+     "Invesco EUR AAA CLO UCITS ETF Acc",
+     "L&G Corporate Bond ex-Banks Higher Ratings 0-2Y UCITS ETF - EUR Hedged Acc",
+     "iShares € Ultrashort Bond UCITS ETF EUR (Dist)",
+     "JPM EUR Ultra-Short Income UCITS ETF - EUR (acc)",
+     "iShares $ Floating Rate Bond UCITS ETF EUR Hedged (Dist)",
+     "iShares € Floating Rate Bond Advanced UCITS ETF EUR (Dist)",
+     "Franklin Euro Short Maturity UCITS ETF (Dis)",
+     "Invesco US Treasury Bond 0-1 Year UCITS ETF EUR Hdg Acc",
+     "Amundi EUR Floating Rate Corporate Bond ESG UCITS ETF Acc",
+     "Amundi US Treasury Bond 0-1Y UCITS ETF EUR Hedged Acc"
+    ]
+   },
+   {
+    "cluster_id": 8,
     "min_name_similarity": 0.11,
     "names": [
      "Vanguard Global Government Bond UCITS ETF - EUR Hedged Distributing",
@@ -280,6 +288,7 @@
     "min_name_similarity": 0.0,
     "names": [
      "Invesco MSCI USA UCITS ETF EUR Hgd Acc",
+     "Amundi Core MSCI USA UCITS ETF EUR Hedged Acc",
      "iShares MSCI USA Swap UCITS ETF EUR Hedged (Acc)",
      "iShares MSCI USA Swap UCITS ETF EUR Hedged (Dist)",
      "iShares S&P 500 Swap UCITS ETF EUR Hedged (Acc)",
@@ -295,91 +304,26 @@
     ]
    },
    {
-    "cluster_id": 10,
-    "min_name_similarity": 0.0,
-    "names": [
-     "Invesco BulletShares 2026 EUR Corporate Bond UCITS ETF Acc",
-     "Invesco BulletShares 2026 EUR Corporate Bond UCITS ETF Dist",
-     "iShares iBonds Dec 2027 Term € Corp UCITS ETF EUR (Dist)",
-     "Invesco BulletShares 2027 EUR Corporate Bond UCITS ETF Acc",
-     "iShares iBonds Dec 2026 Term € Italy Govt Bond UCITS ETF EUR (Dist)",
-     "iShares iBonds Dec 2026 Term € Corp UCITS ETF EUR (Dist)",
-     "iShares iBonds Dec 2026 Term € Corp UCITS ETF EUR (Acc)",
-     "Invesco BulletShares 2027 EUR Corporate Bond UCITS ETF Dist",
-     "iShares iBonds Dec 2027 Term € Corp UCITS ETF EUR (Acc)",
-     "Xtrackers II Target Maturity Sept 2027 EUR Corporate Bond UCITS ETF",
-     "Xtrackers II Target Maturity Sept 2027 EUR Corporate Bond UCITS ETF",
-     "Amundi Fixed Maturity 2027 German Bund Government Bond UCITS ETF Dist"
-    ]
-   },
-   {
     "cluster_id": 11,
-    "min_name_similarity": 0.17,
-    "names": [
-     "Amundi MSCI Emerging Markets III UCITS ETF EUR Acc",
-     "Xtrackers MSCI Emerging Markets UCITS ETF 1D",
-     "iShares MSCI EM UCITS ETF USD (Dist)",
-     "SPDR MSCI Emerging Markets UCITS ETF",
-     "iShares MSCI EM UCITS ETF USD (Acc)",
-     "Xtrackers MSCI Emerging Markets UCITS ETF 1C",
-     "Xtrackers MSCI Emerging Markets Swap UCITS ETF 1C",
-     "Amundi MSCI Emerging Markets UCITS ETF - EUR (C)",
-     "Amundi Index MSCI Emerging Markets UCITS ETF DR (D)",
-     "Amundi MSCI Emerging Markets II UCITS ETF Dist",
-     "Xtrackers MSCI Emerging Markets Swap UCITS ETF 1D"
-    ]
-   },
-   {
-    "cluster_id": 12,
-    "min_name_similarity": 0.0,
-    "names": [
-     "iShares $ Ultrashort Bond UCITS ETF USD (Dist)",
-     "JPM USD Ultra-Short Income UCITS ETF - USD (dist)",
-     "JPM USD Ultra-Short Income UCITS ETF - USD (acc)",
-     "iShares $ Treasury Bond 0-1yr UCITS ETF USD (Dist)",
-     "JPM BetaBuilders US Treasury Bond 0-1 yr UCITS ETF - USD (acc)",
-     "Invesco US Treasury Bond 0-1 Year UCITS ETF Dist",
-     "Xtrackers US Treasuries Ultrashort Bond UCITS ETF 1C",
-     "Xtrackers II USD Overnight Rate Swap UCITS ETF 1C",
-     "Amundi USD Fed Funds Rate UCITS ETF Acc",
-     "Amundi USD Fed Funds Rate UCITS ETF Dist",
-     "Amundi US Treasury Bond 0-1Y UCITS ETF Acc"
-    ]
-   },
-   {
-    "cluster_id": 14,
-    "min_name_similarity": 0.0,
-    "names": [
-     "iShares eb.rexx Government Germany 2.5-5.5yr UCITS ETF (DE)",
-     "iShares € Govt Bond 3-5yr UCITS ETF EUR (Dist)",
-     "SPDR Bloomberg 3-5 Year Euro Government Bond UCITS ETF (Dist)",
-     "Xtrackers II Eurozone Government Bond 3-5 UCITS ETF 1C",
-     "Xtrackers II Eurozone Government Bond 3-5 UCITS ETF 1D",
-     "Amundi Euro Government Bond 3-5Y UCITS ETF Acc",
-     "Amundi Euro Government Bond 3-5Y UCITS ETF Dist",
-     "Amundi Euro Highest Rated Macro-Weighted Government Bond 3-5Y UCITS ETF Acc",
-     "Amundi Euro Government Low Duration Tilted Green Bond UCITS ETF Acc",
-     "VanEck iBoxx EUR Sovereign Capped AAA-AA 1-5 UCITS ETF"
-    ]
-   },
-   {
-    "cluster_id": 15,
     "min_name_similarity": 0.0,
     "names": [
      "iShares iBonds Dec 2028 Term € Corp UCITS ETF EUR (Dist)",
      "Invesco BulletShares 2028 EUR Corporate Bond UCITS ETF Acc",
      "iShares iBonds Dec 2028 Term € Corp UCITS ETF EUR (Acc)",
+     "iShares iBonds Dec 2029 Term € Corp UCITS ETF EUR (Dist)",
      "Invesco BulletShares 2028 EUR Corporate Bond UCITS ETF Dist",
+     "Invesco BulletShares 2029 EUR Corporate Bond UCITS ETF Acc",
      "iShares iBonds Dec 2028 Term € Italy Govt Bond UCITS ETF EUR (Dist)",
-     "Vanguard EUR Corporate 1-3 Year Bond UCITS ETF - EUR Distributing",
-     "Vanguard EUR Corporate 1-3 Year Bond UCITS ETF - EUR Accumulating",
+     "Invesco BulletShares 2029 EUR Corporate Bond UCITS ETF Dist",
+     "Xtrackers II Target Maturity Sept 2029 EUR Corporate Bond UCITS ETF",
+     "Xtrackers II Target Maturity Sept 2029 EUR Corporate Bond UCITS ETF",
      "Amundi Fixed Maturity 2028 Euro Government Bond Broad UCITS ETF Dist",
      "Amundi Fixed Maturity 2028 Euro Government Bond Yield + UCITS ETF Dist",
      "Xtrackers II Target Maturity Sept 2028 EUR Corporate Bond UCITS ETF"
     ]
    },
    {
-    "cluster_id": 16,
+    "cluster_id": 14,
     "min_name_similarity": 0.0,
     "names": [
      "SPDR S&P 500 UCITS ETF (Acc)",
@@ -395,37 +339,23 @@
     ]
    },
    {
-    "cluster_id": 18,
-    "min_name_similarity": 0.0,
+    "cluster_id": 16,
+    "min_name_similarity": 0.1,
     "names": [
-     "Franklin Sustainable Euro Green Corp 1-5 Year UCITS ETF (Acc)",
-     "iShares € Corp Bond 1-5yr UCITS ETF EUR (Acc)",
-     "Invesco EUR Corporate Bond ESG Short Duration Multi-Factor UCITS ETF Dist",
-     "Invesco EUR Corporate Bond ESG Short Duration Multi-Factor UCITS ETF Acc",
-     "iShares € Corp Bond ex-Financials 1-5Yr ESG SRI UCITS ETF EUR (Dist)",
-     "iShares € Corp Bond 1-5yr UCITS ETF EUR (Dist)",
-     "JPM EUR Corporate Bond 1-5 yr Research Enhanced Index (ESG) UCITS ETF - EUR (acc)",
-     "Amundi EUR Corporate Bond 1-5Y ESG UCITS ETF Acc",
-     "Xtrackers II EUR Corporate Bond Short Duration SRI PAB UCITS ETF 1C"
+     "iShares € Govt Bond 3-5yr UCITS ETF EUR (Dist)",
+     "iShares € Govt Bond 3-7yr UCITS ETF EUR (Acc)",
+     "Invesco Euro Government Bond 3-5 Year UCITS ETF Dist",
+     "SPDR Bloomberg 3-5 Year Euro Government Bond UCITS ETF (Dist)",
+     "Xtrackers II Eurozone Government Bond 3-5 UCITS ETF 1C",
+     "Xtrackers II Eurozone Government Bond 3-5 UCITS ETF 1D",
+     "Amundi Euro Government Bond 3-5Y UCITS ETF Acc",
+     "Amundi Euro Government Bond 3-5Y UCITS ETF Dist",
+     "Amundi Euro Government Low Duration Tilted Green Bond UCITS ETF Acc",
+     "Xtrackers II Eurozone Government Bond 3-5 ESG Tilted UCITS ETF 1C"
     ]
    },
    {
-    "cluster_id": 20,
-    "min_name_similarity": 0.0,
-    "names": [
-     "SPDR Bloomberg U.S. Treasury Bond UCITS ETF (Dist)",
-     "Invesco US Treasury Bond UCITS ETF Dist",
-     "Vanguard USD Treasury Bond UCITS ETF - (USD) Acc",
-     "JPM BetaBuilders US Treasury Bond UCITS ETF - USD (acc)",
-     "iShares $ Treasury Bond UCITS ETF USD (Dist)",
-     "Vanguard USD Treasury Bond UCITS ETF - (USD) Dist",
-     "Xtrackers II US Treasuries UCITS ETF 1D",
-     "Amundi Prime US Treasury UCITS ETF DR (D)",
-     "Amundi Prime US Treasury UCITS ETF DR (C)"
-    ]
-   },
-   {
-    "cluster_id": 21,
+    "cluster_id": 17,
     "min_name_similarity": 0.0,
     "names": [
      "iShares EURO STOXX UCITS ETF (DE)",
@@ -439,7 +369,21 @@
     ]
    },
    {
-    "cluster_id": 23,
+    "cluster_id": 18,
+    "min_name_similarity": 0.0,
+    "names": [
+     "iShares iBonds Dec 2032 Term € Corp UCITS ETF EUR (Dist)",
+     "iShares iBonds Dec 2031 Term € Corp UCITS ETF EUR (Acc)",
+     "iShares iBonds Dec 2031 Term € Corp UCITS ETF EUR (Dist)",
+     "iShares iBonds Dec 2032 Term € Corp UCITS ETF EUR (Acc)",
+     "Xtrackers II Target Maturity Sept 2031 EUR Corporate Bond UCITS ETF",
+     "Xtrackers II Target Maturity Sept 2031 EUR Corporate Bond UCITS ETF",
+     "Xtrackers II Target Maturity Sept 2032 EUR Corporate Bond UCITS ETF",
+     "VanEck iBoxx EUR Corporates UCITS ETF"
+    ]
+   },
+   {
+    "cluster_id": 19,
     "min_name_similarity": 0.0,
     "names": [
      "Invesco FTSE All-World UCITS ETF Dist",
@@ -450,6 +394,62 @@
      "iShares MSCI ACWI UCITS ETF USD (Acc)",
      "Vanguard FTSE All-World UCITS ETF - (USD) Acc",
      "Amundi MSCI All Country World UCITS ETF EUR Acc"
+    ]
+   },
+   {
+    "cluster_id": 21,
+    "min_name_similarity": 0.0,
+    "names": [
+     "Franklin Sustainable Euro Green Corp 1-5 Year UCITS ETF (Acc)",
+     "iShares € Corp Bond 1-5yr UCITS ETF EUR (Acc)",
+     "Invesco EUR Corporate Bond ESG Short Duration Multi-Factor UCITS ETF Dist",
+     "Invesco EUR Corporate Bond ESG Short Duration Multi-Factor UCITS ETF Acc",
+     "iShares € Corp Bond ex-Financials 1-5Yr ESG SRI UCITS ETF EUR (Dist)",
+     "iShares € Corp Bond 1-5yr UCITS ETF EUR (Dist)",
+     "JPM EUR Corporate Bond 1-5 yr Research Enhanced Index (ESG) UCITS ETF - EUR (acc)",
+     "Amundi EUR Corporate Bond 1-5Y ESG UCITS ETF Acc"
+    ]
+   },
+   {
+    "cluster_id": 22,
+    "min_name_similarity": 0.0,
+    "names": [
+     "iShares € Corp Bond 0-3Yr ESG SRI UCITS ETF EUR (Acc)",
+     "SPDR Bloomberg 0-3 Year Euro Corporate Bond UCITS ETF (Acc)",
+     "iShares iBonds Dec 2026 Term € Corp UCITS ETF EUR (Dist)",
+     "iShares iBonds Dec 2026 Term € Corp UCITS ETF EUR (Acc)",
+     "SPDR Bloomberg SASB 0-3 Year Euro Corporate ESG UCITS ETF (Acc)",
+     "SPDR Bloomberg 0-3 Year Euro Corporate Bond UCITS ETF (Dist)",
+     "iShares € Corp Bond 0-3Yr ESG SRI UCITS ETF EUR (Dist)",
+     "Amundi EUR Corporate Bond 0-3Y ESG UCITS ETF DR (C)"
+    ]
+   },
+   {
+    "cluster_id": 23,
+    "min_name_similarity": 0.0,
+    "names": [
+     "SPDR Bloomberg U.S. Treasury Bond UCITS ETF (Dist)",
+     "Invesco US Treasury Bond UCITS ETF Dist",
+     "Vanguard USD Treasury Bond UCITS ETF - (USD) Acc",
+     "JPM BetaBuilders US Treasury Bond UCITS ETF - USD (acc)",
+     "iShares $ Treasury Bond UCITS ETF USD (Dist)",
+     "Vanguard USD Treasury Bond UCITS ETF - (USD) Dist",
+     "Xtrackers II US Treasuries UCITS ETF 1D",
+     "Amundi Prime US Treasury UCITS ETF DR (C)"
+    ]
+   },
+   {
+    "cluster_id": 24,
+    "min_name_similarity": 0.0,
+    "names": [
+     "iShares $ Ultrashort Bond UCITS ETF USD (Dist)",
+     "JPM USD Ultra-Short Income UCITS ETF - USD (dist)",
+     "JPM USD Ultra-Short Income UCITS ETF - USD (acc)",
+     "Invesco US Treasury Bond 0-1 Year UCITS ETF Dist",
+     "Xtrackers US Treasuries Ultrashort Bond UCITS ETF 1C",
+     "Xtrackers II USD Overnight Rate Swap UCITS ETF 1C",
+     "Amundi USD Fed Funds Rate UCITS ETF Acc",
+     "Amundi USD Fed Funds Rate UCITS ETF Dist"
     ]
    },
    {
@@ -467,79 +467,58 @@
     ]
    },
    {
-    "cluster_id": 28,
+    "cluster_id": 27,
+    "min_name_similarity": 0.17,
+    "names": [
+     "Amundi MSCI Emerging Markets III UCITS ETF EUR Acc",
+     "Xtrackers MSCI Emerging Markets UCITS ETF 1D",
+     "iShares MSCI EM UCITS ETF USD (Acc)",
+     "Xtrackers MSCI Emerging Markets UCITS ETF 1C",
+     "Amundi MSCI Emerging Markets UCITS ETF - EUR (C)",
+     "Amundi Index MSCI Emerging Markets UCITS ETF DR (D)",
+     "Amundi MSCI Emerging Markets II UCITS ETF Dist"
+    ]
+   },
+   {
+    "cluster_id": 30,
     "min_name_similarity": 0.0,
     "names": [
-     "iShares iBonds Dec 2032 Term € Corp UCITS ETF EUR (Dist)",
      "iShares iBonds Dec 2033 Term € Corp UCITS ETF EUR (Dist)",
-     "iShares iBonds Dec 2032 Term € Corp UCITS ETF EUR (Acc)",
+     "iShares iBonds Dec 2034 Term € Corp UCITS ETF EUR (Dist)",
+     "iShares iBonds Dec 2034 Term € Corp UCITS ETF EUR (Acc)",
      "iShares iBonds Dec 2033 Term € Corp UCITS ETF EUR (Acc)",
      "Xtrackers II Target Maturity Sept 2033 EUR Corporate Bond UCITS ETF",
      "Xtrackers II Target Maturity Sept 2033 EUR Corporate Bond UCITS ETF",
-     "Xtrackers II Target Maturity Sept 2032 EUR Corporate Bond UCITS ETF"
+     "Xtrackers II Target Maturity Sept 2034 EUR Corporate Bond UCITS ETF"
     ]
    },
    {
-    "cluster_id": 32,
-    "min_name_similarity": 0.14,
+    "cluster_id": 33,
+    "min_name_similarity": 0.09,
     "names": [
-     "iShares € Aggregate Bond ESG SRI UCITS ETF EUR (Acc)",
-     "iShares € Aggregate Bond ESG SRI UCITS ETF EUR (Dist)",
-     "SPDR Bloomberg Euro Aggregate Bond UCITS ETF (Dist)",
-     "Amundi Euro Aggregate Bond ESG UCITS ETF DR (C)",
-     "Amundi Euro Aggregate Bond ESG UCITS ETF DR - EUR (D)",
-     "YIS EMU Government Bond UCITS ETF EUR"
+     "iShares iBonds Dec 2027 Term € Corp UCITS ETF EUR (Dist)",
+     "Invesco BulletShares 2027 EUR Corporate Bond UCITS ETF Acc",
+     "Invesco BulletShares 2027 EUR Corporate Bond UCITS ETF Dist",
+     "iShares iBonds Dec 2027 Term € Corp UCITS ETF EUR (Acc)",
+     "Xtrackers II Target Maturity Sept 2027 EUR Corporate Bond UCITS ETF",
+     "Xtrackers II Target Maturity Sept 2027 EUR Corporate Bond UCITS ETF",
+     "Amundi Fixed Maturity 2027 German Bund Government Bond UCITS ETF Dist"
     ]
    },
    {
-    "cluster_id": 35,
+    "cluster_id": 34,
     "min_name_similarity": 0.14,
     "names": [
-     "iShares $ Treasury Bond 1-3yr UCITS ETF USD (Dist)",
-     "SPDR Bloomberg 1-3 Year U.S. Treasury Bond UCITS ETF (Dist)",
-     "JPM BetaBuilders US Treasury Bond 1-3 yr UCITS ETF - USD (acc)",
-     "Invesco US Treasury Bond 1-3 Year UCITS ETF Dist",
-     "Invesco US Treasury Bond 1-3 Year UCITS ETF Acc",
-     "Xtrackers II US Treasuries 1-3 UCITS ETF 1D"
-    ]
-   },
-   {
-    "cluster_id": 36,
-    "min_name_similarity": 0.14,
-    "names": [
+     "Vanguard U.S. Treasury 7-10 Year Bond UCITS ETF - (USD) Distributing",
+     "Vanguard U.S. Treasury 7-10 Year Bond UCITS ETF - (USD) Accumulating",
      "iShares $ Treasury Bond 7-10yr UCITS ETF USD (Dist)",
-     "Invesco US Treasury Bond 7-10 Year UCITS ETF Dist",
      "Invesco US Treasury Bond 7-10 Year UCITS ETF Acc",
      "SPDR Bloomberg 7-10 Year U.S. Treasury Bond UCITS ETF (Dist)",
-     "Amundi US Treasury Bond 7-10Y UCITS ETF Acc",
      "Xtrackers II US Treasuries 7-10 UCITS ETF 1D"
     ]
    },
    {
-    "cluster_id": 37,
-    "min_name_similarity": 0.1,
-    "names": [
-     "iShares Germany Govt Bond UCITS ETF EUR (Dist)",
-     "Xtrackers II Germany Government Bond UCITS ETF 1D",
-     "Xtrackers II Germany Government Bond UCITS ETF 1C",
-     "Amundi Euro Highest Rated Macro-Weighted Government Bond UCITS ETF Acc",
-     "Amundi Govt Bond Highest Rated Euro Investment Grade UCITS ETF DR - EUR (C)",
-     "Xtrackers II ESG Eurozone Government Bond UCITS ETF 1C"
-    ]
-   },
-   {
     "cluster_id": 41,
-    "min_name_similarity": 0.08,
-    "names": [
-     "JPM EUR Government Bond Active UCITS ETF - EUR (dist)",
-     "JPM EUR Government Bond Active UCITS ETF - EUR (acc)",
-     "Xtrackers II iBoxx Eurozone Government Bond Yield Plus UCITS ETF 1C",
-     "Xtrackers II iBoxx Eurozone Government Bond Yield Plus UCITS ETF 1D",
-     "Amundi Govt Bond Lowest Rated Euro Investment Grade UCITS ETF DR - EUR (C)"
-    ]
-   },
-   {
-    "cluster_id": 42,
     "min_name_similarity": 0.0,
     "names": [
      "Invesco USD AAA CLO UCITS ETF Acc",
@@ -551,17 +530,6 @@
    },
    {
     "cluster_id": 44,
-    "min_name_similarity": 0.0,
-    "names": [
-     "iShares iBonds Dec 2031 Term € Corp UCITS ETF EUR (Acc)",
-     "iShares iBonds Dec 2031 Term € Corp UCITS ETF EUR (Dist)",
-     "Xtrackers II Target Maturity Sept 2031 EUR Corporate Bond UCITS ETF",
-     "Xtrackers II Target Maturity Sept 2031 EUR Corporate Bond UCITS ETF",
-     "VanEck iBoxx EUR Corporates UCITS ETF"
-    ]
-   },
-   {
-    "cluster_id": 45,
     "min_name_similarity": 0.11,
     "names": [
      "Invesco US Treasury Bond 10+ Year UCITS ETF Acc",
@@ -572,18 +540,29 @@
     ]
    },
    {
-    "cluster_id": 46,
-    "min_name_similarity": 0.1,
+    "cluster_id": 45,
+    "min_name_similarity": 0.0,
     "names": [
-     "iShares iBonds Dec 2029 Term € Corp UCITS ETF EUR (Dist)",
-     "Invesco BulletShares 2029 EUR Corporate Bond UCITS ETF Acc",
-     "Invesco BulletShares 2029 EUR Corporate Bond UCITS ETF Dist",
-     "Xtrackers II Target Maturity Sept 2029 EUR Corporate Bond UCITS ETF",
-     "Xtrackers II Target Maturity Sept 2029 EUR Corporate Bond UCITS ETF"
+     "Global X 1-3 Month T-Bill UCITS ETF USD Accumulating",
+     "iShares $ Treasury Bond 0-1yr UCITS ETF USD (Dist)",
+     "JPM BetaBuilders US Treasury Bond 0-1 yr UCITS ETF - USD (acc)",
+     "Vanguard U.S. Treasury 0-1 Year Bond UCITS ETF - (USD) Acc",
+     "Amundi US Treasury Bond 0-1Y UCITS ETF Acc"
     ]
    },
    {
-    "cluster_id": 47,
+    "cluster_id": 46,
+    "min_name_similarity": 0.14,
+    "names": [
+     "Vanguard U.S. Treasury 1-3 Year Bond UCITS ETF - (USD) Distributing",
+     "Vanguard U.S. Treasury 1-3 Year Bond UCITS ETF - (USD) Accumulating",
+     "iShares $ Treasury Bond 1-3yr UCITS ETF USD (Dist)",
+     "Invesco US Treasury Bond 1-3 Year UCITS ETF Acc",
+     "Xtrackers II US Treasuries 1-3 UCITS ETF 1D"
+    ]
+   },
+   {
+    "cluster_id": 48,
     "min_name_similarity": 0.14,
     "names": [
      "iShares Global Govt Bond UCITS ETF USD (Dist)",
@@ -594,18 +573,18 @@
     ]
    },
    {
-    "cluster_id": 48,
-    "min_name_similarity": 0.14,
+    "cluster_id": 49,
+    "min_name_similarity": 0.11,
     "names": [
-     "Invesco US Treasury Bond 3-7 Year UCITS ETF Dist",
-     "Invesco US Treasury Bond 3-7 Year UCITS ETF Acc",
-     "iShares $ Treasury Bond 3-7yr UCITS ETF USD (Dist)",
-     "SPDR Bloomberg 3-7 Year U.S. Treasury Bond UCITS ETF (Dist)",
-     "Xtrackers II US Treasuries 3-7 UCITS ETF 1D"
+     "iShares Germany Govt Bond UCITS ETF EUR (Dist)",
+     "Xtrackers II Germany Government Bond UCITS ETF 1D",
+     "Xtrackers II Germany Government Bond UCITS ETF 1C",
+     "Amundi Euro Highest Rated Macro-Weighted Government Bond UCITS ETF Acc",
+     "Xtrackers II ESG Eurozone Government Bond UCITS ETF 1C"
     ]
    },
    {
-    "cluster_id": 53,
+    "cluster_id": 55,
     "min_name_similarity": 0.08,
     "names": [
      "SPDR Bloomberg 1-5 Year U.S. Corporate Bond UCITS ETF (Acc)",
@@ -615,17 +594,37 @@
     ]
    },
    {
-    "cluster_id": 57,
-    "min_name_similarity": 0.0,
+    "cluster_id": 59,
+    "min_name_similarity": 0.17,
     "names": [
-     "iShares iBonds Dec 2026 Term $ Corp UCITS ETF USD (Dist)",
-     "iShares iBonds Dec 2026 Term $ Corp UCITS ETF USD (Acc)",
-     "iShares iBonds Dec 2027 Term $ Corp UCITS ETF USD (Acc)",
-     "Invesco BulletShares 2026 USD Corporate Bond UCITS ETF Dist"
+     "iShares US Aggregate Bond UCITS ETF EUR Hedged (Dist)",
+     "Invesco US Treasury Bond UCITS ETF EUR Hdg Dist",
+     "Vanguard USD Treasury Bond UCITS ETF - EUR Hedged Acc",
+     "Xtrackers II US Treasuries UCITS ETF 2D EUR Hedged"
     ]
    },
    {
-    "cluster_id": 63,
+    "cluster_id": 61,
+    "min_name_similarity": 0.0,
+    "names": [
+     "iShares iBonds Dec 2029 Term € Corp Crossover UCITS ETF EUR (Dist)",
+     "iShares € Flexible Income Bond Active UCITS ETF EUR (Dist)",
+     "iShares € Flexible Income Bond Active UCITS ETF EUR (Acc)",
+     "iShares iBonds Dec 2029 Term € Corp Crossover UCITS ETF EUR (Acc)"
+    ]
+   },
+   {
+    "cluster_id": 65,
+    "min_name_similarity": 0.1,
+    "names": [
+     "iShares GBP Corp Bond 0-5yr UCITS ETF EUR Hedged (Acc)",
+     "Vanguard EUR Corporate 1-3 Year Bond UCITS ETF - EUR Distributing",
+     "Vanguard EUR Corporate 1-3 Year Bond UCITS ETF - EUR Accumulating",
+     "Xtrackers II EUR Corporate Bond Short Duration SRI PAB UCITS ETF 1C"
+    ]
+   },
+   {
+    "cluster_id": 68,
     "min_name_similarity": 0.12,
     "names": [
      "iShares $ TIPS UCITS ETF USD (Acc)",
@@ -635,7 +634,7 @@
     ]
    },
    {
-    "cluster_id": 68,
+    "cluster_id": 73,
     "min_name_similarity": 0.1,
     "names": [
      "SPDR Bloomberg 0-3 Year U.S. Corporate Bond UCITS ETF (Dist)",
@@ -645,7 +644,7 @@
     ]
    },
    {
-    "cluster_id": 69,
+    "cluster_id": 74,
     "min_name_similarity": 0.08,
     "names": [
      "iShares $ Treasury Bond 1-3yr UCITS ETF EUR Hedged (Acc)",
@@ -655,7 +654,25 @@
     ]
    },
    {
-    "cluster_id": 83,
+    "cluster_id": 81,
+    "min_name_similarity": 0.0,
+    "names": [
+     "iShares € Germany Govt Bond 3-5yr UCITS ETF (DE) EUR (Dist)",
+     "Amundi Euro Highest Rated Macro-Weighted Government Bond 3-5Y UCITS ETF Acc",
+     "VanEck iBoxx EUR Sovereign Capped AAA-AA 1-5 UCITS ETF"
+    ]
+   },
+   {
+    "cluster_id": 84,
+    "min_name_similarity": 0.0,
+    "names": [
+     "iShares Euro Government Bond Capped 1.5-10.5yr UCITS ETF (DE)",
+     "Xtrackers II Eurozone Government Bond 5-7 ESG Tilted UCITS ETF 1C",
+     "VanEck iBoxx EUR Sovereign Diversified 1-10 UCITS ETF"
+    ]
+   },
+   {
+    "cluster_id": 88,
     "min_name_similarity": 0.17,
     "names": [
      "Amundi ShortDAX Daily (-2x) Inverse UCITS ETF Acc",
@@ -664,7 +681,7 @@
     ]
    },
    {
-    "cluster_id": 84,
+    "cluster_id": 90,
     "min_name_similarity": 0.12,
     "names": [
      "iShares iBonds Dec 2028 Term $ Corp UCITS ETF USD (Acc)",
@@ -673,16 +690,25 @@
     ]
    },
    {
-    "cluster_id": 98,
-    "min_name_similarity": 0.1,
+    "cluster_id": 94,
+    "min_name_similarity": 0.08,
     "names": [
-     "iShares iBonds Dec 2034 Term € Corp UCITS ETF EUR (Dist)",
-     "iShares iBonds Dec 2034 Term € Corp UCITS ETF EUR (Acc)",
-     "Xtrackers II Target Maturity Sept 2034 EUR Corporate Bond UCITS ETF"
+     "iShares iBonds Dec 2028 Term € Corp Crossover UCITS ETF EUR (Acc)",
+     "iShares iBonds Dec 2028 Term € Corp Crossover UCITS ETF EUR (Dist)",
+     "Amundi EUR Short Term High Yield Corporate Bond ESG UCITS ETF Dist"
     ]
    },
    {
-    "cluster_id": 105,
+    "cluster_id": 103,
+    "min_name_similarity": 0.14,
+    "names": [
+     "iShares Core UK Gilts UCITS ETF EUR Hedged (Dist)",
+     "iShares Core UK Gilts UCITS ETF EUR Hedged (Acc)",
+     "Vanguard U.K. Gilt UCITS ETF - EUR Hedged Acc"
+    ]
+   },
+   {
+    "cluster_id": 112,
     "min_name_similarity": 0.18,
     "names": [
      "iShares S&P 500 Consumer Staples Sector UCITS ETF USD (Acc)",
@@ -691,7 +717,7 @@
     ]
    },
    {
-    "cluster_id": 106,
+    "cluster_id": 113,
     "min_name_similarity": 0.1,
     "names": [
      "iShares S&P 500 Energy Sector UCITS ETF USD (Acc)",
@@ -700,7 +726,7 @@
     ]
    },
    {
-    "cluster_id": 107,
+    "cluster_id": 114,
     "min_name_similarity": 0.18,
     "names": [
      "iShares S&P 500 Health Care Sector UCITS ETF USD (Acc)",
@@ -709,34 +735,34 @@
     ]
    },
    {
-    "cluster_id": 111,
-    "min_name_similarity": 0.11,
+    "cluster_id": 118,
+    "min_name_similarity": 0.12,
+    "names": [
+     "iShares Italy Govt Bond UCITS ETF EUR (Dist)",
+     "Xtrackers II iBoxx Eurozone Government Bond Yield Plus UCITS ETF 1C",
+     "Xtrackers II iBoxx Eurozone Government Bond Yield Plus UCITS ETF 1D"
+    ]
+   },
+   {
+    "cluster_id": 119,
+    "min_name_similarity": 0.12,
     "names": [
      "iShares € Corp Bond Financials UCITS ETF EUR (Dist)",
      "iShares € Corp Bond BBB-BB UCITS ETF EUR (Dist)",
-     "Amundi EUR Corporate Bond PAB Net Zero Ambition UCITS ETF Acc"
+     "Amundi EUR Corporate Bond Climate Paris Aligned UCITS ETF Acc"
     ]
    },
    {
-    "cluster_id": 116,
-    "min_name_similarity": 0.17,
+    "cluster_id": 128,
+    "min_name_similarity": 0.09,
     "names": [
-     "Invesco US Treasury Bond UCITS ETF EUR Hdg Dist",
-     "Vanguard USD Treasury Bond UCITS ETF - EUR Hedged Acc",
-     "Xtrackers II US Treasuries UCITS ETF 2D EUR Hedged"
+     "Invesco Euro Government Bond 7-10 Year UCITS ETF Dist",
+     "Xtrackers II Target Maturity Sept 2035 EUR Corporate Bond UCITS ETF 1D",
+     "Xtrackers II Target Maturity Sept 2036 EUR Corporate Bond UCITS ETF 1D"
     ]
    },
    {
-    "cluster_id": 124,
-    "min_name_similarity": 0.0,
-    "names": [
-     "Vanguard LifeStrategy 60% Equity UCITS ETF - (EUR) Acc",
-     "Vanguard LifeStrategy 60% Equity UCITS ETF - (EUR) Dist",
-     "Amundi Lifecycle 2039 UCITS ETF Acc"
-    ]
-   },
-   {
-    "cluster_id": 127,
+    "cluster_id": 134,
     "min_name_similarity": 0.0,
     "names": [
      "iShares Pfandbriefe UCITS ETF (DE)",
@@ -744,7 +770,7 @@
     ]
    },
    {
-    "cluster_id": 132,
+    "cluster_id": 140,
     "min_name_similarity": 0.0,
     "names": [
      "iShares Diversified Commodity Swap UCITS ETF (DE)",
@@ -752,15 +778,7 @@
     ]
    },
    {
-    "cluster_id": 134,
-    "min_name_similarity": 0.17,
-    "names": [
-     "iShares Euro Government Bond Capped 1.5-10.5yr UCITS ETF (DE)",
-     "VanEck iBoxx EUR Sovereign Diversified 1-10 UCITS ETF"
-    ]
-   },
-   {
-    "cluster_id": 166,
+    "cluster_id": 170,
     "min_name_similarity": 0.14,
     "names": [
      "Fidelity Global HY Corp Bond Research Enhanced PAB UCITS ETF - EUR Hedged Inc",
@@ -768,7 +786,7 @@
     ]
    },
    {
-    "cluster_id": 183,
+    "cluster_id": 187,
     "min_name_similarity": 0.0,
     "names": [
      "Amundi Core MSCI World UCITS ETF Acc",
@@ -776,7 +794,7 @@
     ]
    },
    {
-    "cluster_id": 189,
+    "cluster_id": 194,
     "min_name_similarity": 0.11,
     "names": [
      "SPDR MSCI All Country World Investable Market UCITS ETF (Dist)",
@@ -784,15 +802,7 @@
     ]
    },
    {
-    "cluster_id": 199,
-    "min_name_similarity": 0.09,
-    "names": [
-     "Global X 1-3 Month T-Bill UCITS ETF USD Accumulating",
-     "Vanguard U.S. Treasury 0-1 Year Bond UCITS ETF - (USD) Acc"
-    ]
-   },
-   {
-    "cluster_id": 227,
+    "cluster_id": 236,
     "min_name_similarity": 0.17,
     "names": [
      "Vanguard FTSE All-World UCITS ETF - (USD) Dist",
@@ -800,7 +810,7 @@
     ]
    },
    {
-    "cluster_id": 238,
+    "cluster_id": 248,
     "min_name_similarity": 0.12,
     "names": [
      "iShares J.P. Morgan $ EM Corp Bond UCITS ETF USD (Dist)",
@@ -808,7 +818,7 @@
     ]
    },
    {
-    "cluster_id": 252,
+    "cluster_id": 261,
     "min_name_similarity": 0.1,
     "names": [
      "iShares $ Intermediate Credit Bond UCITS ETF USD (Dist)",
@@ -816,7 +826,7 @@
     ]
    },
    {
-    "cluster_id": 283,
+    "cluster_id": 295,
     "min_name_similarity": 0.0,
     "names": [
      "iShares MSCI France UCITS ETF EUR (Acc)",
@@ -832,22 +842,54 @@
      {
       "isin": "IE0008GO35B5",
       "name": "Invesco USD AAA CLO UCITS ETF Acc",
-      "cluster_id": 42
+      "cluster_id": 41
      },
      {
       "isin": "IE000PKN5N58",
       "name": "Invesco USD AAA CLO UCITS ETF Dist",
-      "cluster_id": 42
+      "cluster_id": 41
      },
      {
       "isin": "IE000U7LIXH5",
       "name": "Invesco EUR AAA CLO UCITS ETF Dist",
-      "cluster_id": 1
+      "cluster_id": 7
      },
      {
       "isin": "IE000Y2JPPS4",
       "name": "Invesco EUR AAA CLO UCITS ETF Acc",
-      "cluster_id": 1
+      "cluster_id": 7
+     }
+    ]
+   },
+   {
+    "normalized_name": "active corporate bond",
+    "hedged": 0,
+    "members": [
+     {
+      "isin": "IE0008JY19B2",
+      "name": "Vanguard Active EUR Corporate Bond UCITS ETF - (EUR) Distributing",
+      "cluster_id": 523
+     },
+     {
+      "isin": "IE000Y090178",
+      "name": "Vanguard Active EUR Corporate Bond UCITS ETF - (EUR) Accumulating",
+      "cluster_id": 934
+     }
+    ]
+   },
+   {
+    "normalized_name": "active high yield corporate bond",
+    "hedged": 0,
+    "members": [
+     {
+      "isin": "IE0001Z91FY3",
+      "name": "Vanguard Active USD High Yield Corporate Bond UCITS ETF - (USD) Distributing",
+      "cluster_id": 403
+     },
+     {
+      "isin": "IE0004NSES78",
+      "name": "Vanguard Active USD High Yield Corporate Bond UCITS ETF - (USD) Accumulating",
+      "cluster_id": 446
      }
     ]
    },
@@ -858,12 +900,12 @@
      {
       "isin": "IE000X59ZHE2",
       "name": "iShares AI Infrastructure UCITS ETF USD (Acc)",
-      "cluster_id": 883
+      "cluster_id": 914
      },
      {
       "isin": "IE000XHZP7D3",
       "name": "WisdomTree AI Infrastructure UCITS ETF - USD Acc",
-      "cluster_id": 894
+      "cluster_id": 925
      }
     ]
    },
@@ -874,17 +916,17 @@
      {
       "isin": "IE0000XTDDA8",
       "name": "Global X Artificial Intelligence UCITS ETF USD Accumulating",
-      "cluster_id": 370
+      "cluster_id": 383
      },
      {
       "isin": "IE00BDVPNG13",
       "name": "WisdomTree Artificial Intelligence UCITS ETF – USD Acc",
-      "cluster_id": 1046
+      "cluster_id": 1068
      },
      {
       "isin": "IE00BK5BCD43",
       "name": "L&G Artificial Intelligence UCITS ETF - USD Acc",
-      "cluster_id": 1118
+      "cluster_id": 1136
      }
     ]
    },
@@ -895,12 +937,12 @@
      {
       "isin": "IE00BGV5VN51",
       "name": "Xtrackers Artificial Intelligence & Big Data UCITS ETF 1C",
-      "cluster_id": 1092
+      "cluster_id": 1108
      },
      {
       "isin": "IE00BGV5VP75",
       "name": "Xtrackers Artificial Intelligence and Big Data UCITS ETF 1D",
-      "cluster_id": 1093
+      "cluster_id": 1109
      }
     ]
    },
@@ -911,22 +953,22 @@
      {
       "isin": "IE000FG3UNB8",
       "name": "Invesco EUR AT1 CoCo Bond UCITS ETF Acc",
-      "cluster_id": 604
+      "cluster_id": 636
      },
      {
       "isin": "IE000VVC8KW9",
       "name": "Invesco EUR AT1 CoCo Bond UCITS ETF Dist",
-      "cluster_id": 857
+      "cluster_id": 891
      },
      {
       "isin": "IE00BZ0XVF52",
       "name": "WisdomTree AT1 CoCo Bond UCITS ETF – USD",
-      "cluster_id": 292
+      "cluster_id": 305
      },
      {
       "isin": "IE00BZ0XVG69",
       "name": "WisdomTree AT1 CoCo Bond UCITS ETF - USD Acc",
-      "cluster_id": 292
+      "cluster_id": 305
      }
     ]
    },
@@ -937,12 +979,12 @@
      {
       "isin": "IE000940RNE6",
       "name": "WisdomTree Blockchain UCITS ETF - USD Acc",
-      "cluster_id": 512
+      "cluster_id": 531
      },
      {
       "isin": "IE000XAGSCY5",
       "name": "Global X Blockchain UCITS ETF USD Accumulating",
-      "cluster_id": 887
+      "cluster_id": 917
      }
     ]
    },
@@ -953,49 +995,12 @@
      {
       "isin": "IE00BG0J4957",
       "name": "iShares Broad $ High Yield Corp Bond UCITS ETF USD (Dist)",
-      "cluster_id": 1076
+      "cluster_id": 1094
      },
      {
       "isin": "IE00BG0J4B71",
       "name": "iShares Broad € High Yield Corp Bond UCITS ETF EUR (Dist)",
-      "cluster_id": 19
-     }
-    ]
-   },
-   {
-    "normalized_name": "broad high yield corp bond hedged",
-    "hedged": 1,
-    "members": [
-     {
-      "isin": "IE000EVUY6K9",
-      "name": "iShares Broad $ High Yield Corp Bond UCITS ETF EUR Hedged (Dist)",
-      "cluster_id": 596
-     },
-     {
-      "isin": "IE000VSFIC94",
-      "name": "iShares Broad $ High Yield Corp Bond UCITS ETF EUR Hedged (Acc)",
-      "cluster_id": 99
-     }
-    ]
-   },
-   {
-    "normalized_name": "bulletshares 2026 corporate bond",
-    "hedged": 0,
-    "members": [
-     {
-      "isin": "IE0004QWOTD5",
-      "name": "Invesco BulletShares 2026 EUR Corporate Bond UCITS ETF Acc",
-      "cluster_id": 10
-     },
-     {
-      "isin": "IE000AYJ75E5",
-      "name": "Invesco BulletShares 2026 EUR Corporate Bond UCITS ETF Dist",
-      "cluster_id": 10
-     },
-     {
-      "isin": "IE000O36LOH8",
-      "name": "Invesco BulletShares 2026 USD Corporate Bond UCITS ETF Dist",
-      "cluster_id": 57
+      "cluster_id": 47
      }
     ]
    },
@@ -1006,17 +1011,17 @@
      {
       "isin": "IE000BMDG046",
       "name": "Invesco BulletShares 2027 USD Corporate Bond UCITS ETF Dist",
-      "cluster_id": 541
+      "cluster_id": 568
      },
      {
       "isin": "IE000LGHLQ71",
       "name": "Invesco BulletShares 2027 EUR Corporate Bond UCITS ETF Acc",
-      "cluster_id": 10
+      "cluster_id": 33
      },
      {
       "isin": "IE000XOS4OJ6",
       "name": "Invesco BulletShares 2027 EUR Corporate Bond UCITS ETF Dist",
-      "cluster_id": 10
+      "cluster_id": 33
      }
     ]
    },
@@ -1027,17 +1032,17 @@
      {
       "isin": "IE00079EUF59",
       "name": "Invesco BulletShares 2028 EUR Corporate Bond UCITS ETF Acc",
-      "cluster_id": 15
+      "cluster_id": 11
      },
      {
       "isin": "IE000A0RC215",
       "name": "Invesco BulletShares 2028 USD Corporate Bond UCITS ETF Dist",
-      "cluster_id": 84
+      "cluster_id": 90
      },
      {
       "isin": "IE000LKGEZQ6",
       "name": "Invesco BulletShares 2028 EUR Corporate Bond UCITS ETF Dist",
-      "cluster_id": 15
+      "cluster_id": 11
      }
     ]
    },
@@ -1048,17 +1053,17 @@
      {
       "isin": "IE000C5Q64P6",
       "name": "Invesco BulletShares 2029 USD Corporate Bond UCITS ETF Dist",
-      "cluster_id": 185
+      "cluster_id": 189
      },
      {
       "isin": "IE000P5IB8I8",
       "name": "Invesco BulletShares 2029 EUR Corporate Bond UCITS ETF Acc",
-      "cluster_id": 46
+      "cluster_id": 11
      },
      {
       "isin": "IE000ZC4C5Q1",
       "name": "Invesco BulletShares 2029 EUR Corporate Bond UCITS ETF Dist",
-      "cluster_id": 46
+      "cluster_id": 11
      }
     ]
    },
@@ -1069,38 +1074,17 @@
      {
       "isin": "IE000GB2EQ90",
       "name": "Invesco BulletShares 2030 USD Corporate Bond UCITS ETF Dist",
-      "cluster_id": 185
+      "cluster_id": 189
      },
      {
       "isin": "IE000I25S1V5",
       "name": "Invesco BulletShares 2030 EUR Corporate Bond UCITS ETF Acc",
-      "cluster_id": 2
+      "cluster_id": 1
      },
      {
       "isin": "IE000W6YTDH7",
       "name": "Invesco BulletShares 2030 EUR Corporate Bond UCITS ETF Dist",
-      "cluster_id": 2
-     }
-    ]
-   },
-   {
-    "normalized_name": "cash",
-    "hedged": 0,
-    "members": [
-     {
-      "isin": "IE000AFVKJZ0",
-      "name": "Vanguard EUR Cash UCITS ETF - (EUR) Distributing",
-      "cluster_id": 527
-     },
-     {
-      "isin": "IE000JJPY166",
-      "name": "iShares € Cash UCITS ETF EUR (Acc)",
       "cluster_id": 1
-     },
-     {
-      "isin": "IE000SOORXS0",
-      "name": "Vanguard EUR Cash UCITS ETF - (EUR) Accumulating",
-      "cluster_id": 805
      }
     ]
    },
@@ -1111,12 +1095,12 @@
      {
       "isin": "IE000BWKUES1",
       "name": "Global X Clean Water UCITS ETF USD Accumulating",
-      "cluster_id": 546
+      "cluster_id": 574
      },
      {
       "isin": "IE00BK5BC891",
       "name": "L&G Clean Water UCITS ETF - USD Acc",
-      "cluster_id": 1117
+      "cluster_id": 1135
      }
     ]
    },
@@ -1127,12 +1111,12 @@
      {
       "isin": "IE00BJGWQN72",
       "name": "WisdomTree Cloud Computing UCITS ETF - USD Acc",
-      "cluster_id": 1108
+      "cluster_id": 1125
      },
      {
       "isin": "IE00BMH5YF48",
       "name": "Global X Cloud Computing UCITS ETF USD Accumulating",
-      "cluster_id": 1199
+      "cluster_id": 1217
      }
     ]
    },
@@ -1143,12 +1127,12 @@
      {
       "isin": "IE0003Z9E2Y3",
       "name": "Global X Copper Miners UCITS ETF USD Accumulating",
-      "cluster_id": 420
+      "cluster_id": 436
      },
      {
       "isin": "IE00063FT9K6",
       "name": "iShares Copper Miners UCITS ETF USD (Acc)",
-      "cluster_id": 451
+      "cluster_id": 468
      }
     ]
    },
@@ -1159,12 +1143,12 @@
      {
       "isin": "IE000N85G7P8",
       "name": "Amundi Core MSCI USA UCITS ETF EUR Hedged Acc",
-      "cluster_id": 724
+      "cluster_id": 9
      },
      {
       "isin": "LU3332966160",
       "name": "Amundi Core MSCI USA Swap UCITS ETF EUR Hedged Acc",
-      "cluster_id": 1472
+      "cluster_id": 1475
      }
     ]
    },
@@ -1175,7 +1159,7 @@
      {
       "isin": "IE000BI8OT95",
       "name": "Amundi Core MSCI World UCITS ETF Acc",
-      "cluster_id": 183
+      "cluster_id": 187
      },
      {
       "isin": "IE00B4L5Y983",
@@ -1185,28 +1169,7 @@
      {
       "isin": "LU3206582846",
       "name": "Amundi Core MSCI World Swap UCITS ETF Acc",
-      "cluster_id": 1458
-     }
-    ]
-   },
-   {
-    "normalized_name": "core msci world hedged",
-    "hedged": 1,
-    "members": [
-     {
-      "isin": "IE000H7PE775",
-      "name": "Amundi Core MSCI World UCITS ETF EUR Hedged Acc",
-      "cluster_id": 22
-     },
-     {
-      "isin": "IE00BKBF6H24",
-      "name": "iShares Core MSCI World UCITS ETF EUR Hedged (Dist)",
-      "cluster_id": 22
-     },
-     {
-      "isin": "LU3206582929",
-      "name": "Amundi Core MSCI World Swap UCITS ETF EUR Hedged Acc",
-      "cluster_id": 1459
+      "cluster_id": 1463
      }
     ]
    },
@@ -1217,12 +1180,12 @@
      {
       "isin": "IE00052PGR93",
       "name": "Amundi Core Nasdaq-100 UCITS ETF Dist",
-      "cluster_id": 434
+      "cluster_id": 452
      },
      {
       "isin": "IE000A2YGZU5",
       "name": "Amundi Core Nasdaq-100 UCITS ETF Acc",
-      "cluster_id": 523
+      "cluster_id": 545
      }
     ]
    },
@@ -1233,27 +1196,27 @@
      {
       "isin": "IE0005OFGEA6",
       "name": "Amundi Core S&P 500 UCITS ETF Dist",
-      "cluster_id": 445
+      "cluster_id": 462
      },
      {
       "isin": "IE000UBAW7M3",
       "name": "Amundi Core S&P 500 UCITS ETF Acc",
-      "cluster_id": 8
+      "cluster_id": 10
      },
      {
       "isin": "IE0031442068",
       "name": "iShares Core S&P 500 UCITS ETF USD (Dist)",
-      "cluster_id": 8
+      "cluster_id": 10
      },
      {
       "isin": "IE00B5BMR087",
       "name": "iShares Core S&P 500 UCITS ETF USD (Acc)",
-      "cluster_id": 8
+      "cluster_id": 10
      },
      {
       "isin": "LU1135865084",
       "name": "Amundi Core S&P 500 Swap UCITS ETF Acc",
-      "cluster_id": 1339
+      "cluster_id": 1363
      }
     ]
    },
@@ -1264,12 +1227,12 @@
      {
       "isin": "LU0908500753",
       "name": "Amundi Core STOXX Europe 600 UCITS ETF Acc",
-      "cluster_id": 4
+      "cluster_id": 3
      },
      {
       "isin": "LU0908500837",
       "name": "Amundi Core STOXX Europe 600 UCITS ETF Dist",
-      "cluster_id": 1337
+      "cluster_id": 1361
      }
     ]
    },
@@ -1280,17 +1243,17 @@
      {
       "isin": "IE000AK4O3W6",
       "name": "iShares € Corp Bond 0-3Yr ESG SRI UCITS ETF EUR (Acc)",
-      "cluster_id": 3
+      "cluster_id": 22
      },
      {
       "isin": "IE00BYZTVV78",
       "name": "iShares € Corp Bond 0-3Yr ESG SRI UCITS ETF EUR (Dist)",
-      "cluster_id": 3
+      "cluster_id": 22
      },
      {
       "isin": "IE00BZ048579",
       "name": "iShares $ Corp Bond 0-3Yr ESG SRI UCITS ETF USD (Dist)",
-      "cluster_id": 68
+      "cluster_id": 73
      }
     ]
    },
@@ -1301,7 +1264,7 @@
      {
       "isin": "IE000L2TO2T2",
       "name": "iShares € Corp Bond ESG SRI UCITS ETF EUR (Acc)",
-      "cluster_id": 2
+      "cluster_id": 1
      },
      {
       "isin": "IE00BK4W7N32",
@@ -1316,7 +1279,7 @@
      {
       "isin": "IE00BYZTVT56",
       "name": "iShares € Corp Bond ESG SRI UCITS ETF EUR (Dist)",
-      "cluster_id": 2
+      "cluster_id": 1
      }
     ]
    },
@@ -1327,12 +1290,12 @@
      {
       "isin": "IE000JEXZJT1",
       "name": "Fidelity EUR Corp Bond Research Enhanced UCITS ETF Acc",
-      "cluster_id": 658
+      "cluster_id": 693
      },
      {
       "isin": "IE000W24OG76",
       "name": "Fidelity USD Corp Bond Research Enhanced UCITS ETF Acc",
-      "cluster_id": 862
+      "cluster_id": 895
      }
     ]
    },
@@ -1343,22 +1306,22 @@
      {
       "isin": "IE00BDD48R20",
       "name": "Vanguard USD Corporate 1-3 Year Bond UCITS ETF - (USD) Dist",
-      "cluster_id": 68
+      "cluster_id": 73
      },
      {
       "isin": "IE00BDD48S37",
       "name": "Vanguard EUR Corporate 1-3 Year Bond UCITS ETF - EUR Distributing",
-      "cluster_id": 15
+      "cluster_id": 65
      },
      {
       "isin": "IE00BGYWSV06",
       "name": "Vanguard USD Corporate 1-3 Year Bond UCITS ETF - (USD) Acc",
-      "cluster_id": 68
+      "cluster_id": 73
      },
      {
       "isin": "IE00BH04FZ00",
       "name": "Vanguard EUR Corporate 1-3 Year Bond UCITS ETF - EUR Accumulating",
-      "cluster_id": 15
+      "cluster_id": 65
      }
     ]
    },
@@ -1374,17 +1337,17 @@
      {
       "isin": "IE00BGYWT403",
       "name": "Vanguard EUR Corporate Bond UCITS ETF - (EUR) Acc",
-      "cluster_id": 2
+      "cluster_id": 1
      },
      {
       "isin": "IE00BZ036H21",
       "name": "Xtrackers USD Corporate Bond UCITS ETF 1D",
-      "cluster_id": 101
+      "cluster_id": 109
      },
      {
       "isin": "IE00BZ163G84",
       "name": "Vanguard EUR Corporate Bond UCITS ETF - (EUR) Dist",
-      "cluster_id": 2
+      "cluster_id": 1
      },
      {
       "isin": "IE00BZ163K21",
@@ -1394,48 +1357,32 @@
      {
       "isin": "LU0478205379",
       "name": "Xtrackers II EUR Corporate Bond UCITS ETF 1C",
-      "cluster_id": 2
+      "cluster_id": 1
      },
      {
       "isin": "LU0478205965",
       "name": "Xtrackers II EUR Corporate Bond UCITS ETF 1D",
-      "cluster_id": 2
+      "cluster_id": 1
      },
      {
       "isin": "LU1931975079",
       "name": "Amundi EUR Corporate Bond UCITS ETF Dist",
-      "cluster_id": 2
+      "cluster_id": 1
      },
      {
       "isin": "LU2037749152",
       "name": "Amundi USD Corporate Bond UCITS ETF Dist",
-      "cluster_id": 311
+      "cluster_id": 324
      },
      {
       "isin": "LU2089238625",
       "name": "Amundi EUR Corporate Bond UCITS ETF Acc",
-      "cluster_id": 2
+      "cluster_id": 1
      },
      {
       "isin": "LU2089239276",
       "name": "Amundi USD Corporate Bond UCITS ETF Acc",
-      "cluster_id": 311
-     }
-    ]
-   },
-   {
-    "normalized_name": "corporate bond 0 1y esg",
-    "hedged": 0,
-    "members": [
-     {
-      "isin": "LU1686830065",
-      "name": "Amundi EUR Corporate Bond 0-1Y ESG UCITS ETF DR (D)",
-      "cluster_id": 1363
-     },
-     {
-      "isin": "LU2300294316",
-      "name": "Amundi EUR Corporate Bond 0-1Y ESG UCITS ETF DR (C)",
-      "cluster_id": 1
+      "cluster_id": 324
      }
     ]
    },
@@ -1446,12 +1393,12 @@
      {
       "isin": "LU1437018168",
       "name": "Amundi EUR Corporate Bond ESG UCITS ETF DR (C)",
-      "cluster_id": 2
+      "cluster_id": 1
      },
      {
       "isin": "LU1737653987",
       "name": "Amundi EUR Corporate Bond ESG UCITS ETF DR (D)",
-      "cluster_id": 2
+      "cluster_id": 1
      },
      {
       "isin": "LU1806495575",
@@ -1467,17 +1414,17 @@
      {
       "isin": "IE00BGYWFL94",
       "name": "Vanguard USD Corporate Bond UCITS ETF - EUR Hedged Acc",
-      "cluster_id": 27
+      "cluster_id": 28
      },
      {
       "isin": "IE00BZ036J45",
       "name": "Xtrackers USD Corporate Bond UCITS ETF 2D EUR Hedged",
-      "cluster_id": 121
+      "cluster_id": 130
      },
      {
       "isin": "LU2977997381",
       "name": "Amundi USD Corporate Bond UCITS ETF EUR Hedged Acc",
-      "cluster_id": 121
+      "cluster_id": 130
      }
     ]
    },
@@ -1488,12 +1435,12 @@
      {
       "isin": "IE00BF8J5974",
       "name": "Xtrackers USD Corporate Bond Short Duration SRI PAB UCITS ETF 1D",
-      "cluster_id": 53
+      "cluster_id": 55
      },
      {
       "isin": "LU2178481649",
       "name": "Xtrackers II EUR Corporate Bond Short Duration SRI PAB UCITS ETF 1C",
-      "cluster_id": 18
+      "cluster_id": 65
      }
     ]
    },
@@ -1504,17 +1451,17 @@
      {
       "isin": "IE00BL58LJ19",
       "name": "Xtrackers USD Corporate Bond SRI PAB UCITS ETF 1C",
-      "cluster_id": 101
+      "cluster_id": 109
      },
      {
       "isin": "LU0484968812",
       "name": "Xtrackers II EUR Corporate Bond SRI PAB UCITS ETF 1D",
-      "cluster_id": 2
+      "cluster_id": 1
      },
      {
       "isin": "LU0484968903",
       "name": "Xtrackers II EUR Corporate Bond SRI PAB UCITS ETF 1C",
-      "cluster_id": 2
+      "cluster_id": 1
      }
     ]
    },
@@ -1525,17 +1472,12 @@
      {
       "isin": "IE0003W9O921",
       "name": "Xtrackers USD Corporate Green Bond UCITS ETF 2C",
-      "cluster_id": 417
+      "cluster_id": 432
      },
      {
       "isin": "IE000MCVFK47",
       "name": "Xtrackers EUR Corporate Green Bond UCITS ETF 1C",
-      "cluster_id": 38
-     },
-     {
-      "isin": "LU2370241684",
-      "name": "Amundi Corporate Green Bond UCITS ETF Acc",
-      "cluster_id": 1406
+      "cluster_id": 37
      }
     ]
    },
@@ -1546,17 +1488,17 @@
      {
       "isin": "IE00072RHT03",
       "name": "Invesco Cybersecurity UCITS ETF Acc",
-      "cluster_id": 475
+      "cluster_id": 492
      },
      {
       "isin": "IE00BLPK3577",
       "name": "WisdomTree Cybersecurity UCITS ETF - USD Acc",
-      "cluster_id": 1158
+      "cluster_id": 1176
      },
      {
       "isin": "IE00BMH5Y871",
       "name": "Global X Cybersecurity UCITS ETF USD Accumulating",
-      "cluster_id": 1198
+      "cluster_id": 1216
      }
     ]
    },
@@ -1587,7 +1529,7 @@
      {
       "isin": "LU2090062436",
       "name": "Amundi DAX III UCITS ETF Dist",
-      "cluster_id": 1392
+      "cluster_id": 1415
      },
      {
       "isin": "LU2611732046",
@@ -1603,12 +1545,12 @@
      {
       "isin": "IE000C9LBYZ8",
       "name": "WisdomTree Defensive Defined Return Autocallable EUR Active UCITS ETF - EUR Acc",
-      "cluster_id": 552
+      "cluster_id": 581
      },
      {
       "isin": "IE000F4W1QI5",
       "name": "WisdomTree Defensive Defined Return Autocallable EUR Active UCITS ETF - EUR",
-      "cluster_id": 600
+      "cluster_id": 630
      }
     ]
    },
@@ -1619,12 +1561,12 @@
      {
       "isin": "IE0005VCFMG0",
       "name": "WisdomTree Defined Return Autocallable EUR Active UCITS ETF - EUR",
-      "cluster_id": 448
+      "cluster_id": 465
      },
      {
       "isin": "IE000RAY1B92",
       "name": "WisdomTree Defined Return Autocallable EUR Active UCITS ETF - EUR Acc",
-      "cluster_id": 786
+      "cluster_id": 821
      }
     ]
    },
@@ -1635,12 +1577,12 @@
      {
       "isin": "FR0007056841",
       "name": "Amundi Dow Jones Industrial Average UCITS ETF Dist",
-      "cluster_id": 76
+      "cluster_id": 80
      },
      {
       "isin": "IE00B53L4350",
       "name": "iShares Dow Jones Industrial Average UCITS ETF USD (Acc)",
-      "cluster_id": 981
+      "cluster_id": 1010
      }
     ]
    },
@@ -1651,17 +1593,17 @@
      {
       "isin": "IE000XGYMCA8",
       "name": "iShares $ EM Bond UCITS ETF EUR Hedged (Acc)",
-      "cluster_id": 893
+      "cluster_id": 923
      },
      {
       "isin": "IE00B9M6RS56",
       "name": "iShares J.P. Morgan $ EM Bond EUR Hedged UCITS ETF (Dist)",
-      "cluster_id": 113
+      "cluster_id": 121
      },
      {
       "isin": "IE00BJ5JPH63",
       "name": "iShares J.P. Morgan $ EM Bond UCITS ETF EUR Hedged (Acc)",
-      "cluster_id": 113
+      "cluster_id": 121
      }
     ]
    },
@@ -1672,17 +1614,54 @@
      {
       "isin": "IE00BF51K132",
       "name": "Invesco Emerging Markets USD Bond UCITS ETF Dist",
-      "cluster_id": 1060
+      "cluster_id": 1080
      },
      {
       "isin": "LU0677077884",
       "name": "Xtrackers II J.P. Morgan USD Emerging Markets Bond UCITS ETF 2D",
-      "cluster_id": 299
+      "cluster_id": 312
      },
      {
       "isin": "LU1920015440",
       "name": "Xtrackers II J.P. Morgan USD Emerging Markets Bond UCITS ETF 2C",
-      "cluster_id": 299
+      "cluster_id": 312
+     }
+    ]
+   },
+   {
+    "normalized_name": "emerging m ets equity enhanced active",
+    "hedged": 0,
+    "members": [
+     {
+      "isin": "IE000DNSAS54",
+      "name": "Xtrackers Emerging Markets Equity Enhanced Active UCITS ETF 1C",
+      "cluster_id": 606
+     },
+     {
+      "isin": "IE000OVF8Q66",
+      "name": "iShares Emerging Markets Equity Enhanced Active UCITS ETF USD (Acc)",
+      "cluster_id": 782
+     }
+    ]
+   },
+   {
+    "normalized_name": "emerging m ets government bond",
+    "hedged": 0,
+    "members": [
+     {
+      "isin": "IE00BGYWCB81",
+      "name": "Vanguard USD Emerging Markets Government Bond UCITS ETF - (USD) Acc",
+      "cluster_id": 271
+     },
+     {
+      "isin": "IE00BZ163L38",
+      "name": "Vanguard USD Emerging Markets Government Bond UCITS ETF - (USD) Dist",
+      "cluster_id": 271
+     },
+     {
+      "isin": "LU1681041205",
+      "name": "Amundi USD Emerging Markets Government Bond UCITS ETF Acc",
+      "cluster_id": 1377
      }
     ]
    },
@@ -1693,12 +1672,12 @@
      {
       "isin": "IE00BYSX4739",
       "name": "Fidelity Emerging Markets Quality Income UCITS ETF INC-USD",
-      "cluster_id": 1256
+      "cluster_id": 1273
      },
      {
       "isin": "IE00BYSX4846",
       "name": "Fidelity Emerging Markets Quality Income UCITS ETF ACC-USD",
-      "cluster_id": 1257
+      "cluster_id": 1274
      }
     ]
    },
@@ -1709,28 +1688,12 @@
      {
       "isin": "IE0032077012",
       "name": "Invesco EQQQ Nasdaq-100 UCITS ETF Dist",
-      "cluster_id": 31
+      "cluster_id": 36
      },
      {
       "isin": "IE00BFZXGZ54",
       "name": "Invesco EQQQ Nasdaq-100 UCITS ETF Acc",
-      "cluster_id": 110
-     }
-    ]
-   },
-   {
-    "normalized_name": "erste global equities",
-    "hedged": 0,
-    "members": [
-     {
-      "isin": "IE000GVBJMO6",
-      "name": "Erste ETF Global Equities UCITS ETF Class Acc EUR",
-      "cluster_id": 625
-     },
-     {
-      "isin": "IE000UKN7GP4",
-      "name": "Erste ETF Global Equities UCITS ETF Class Acc USD",
-      "cluster_id": 832
+      "cluster_id": 117
      }
     ]
    },
@@ -1741,17 +1704,17 @@
      {
       "isin": "IE00BGJWWX56",
       "name": "Invesco Euro Government Bond UCITS ETF Dist",
-      "cluster_id": 1088
+      "cluster_id": 1104
      },
      {
       "isin": "LU1437018598",
       "name": "Amundi Euro Government Bond UCITS ETF Acc",
-      "cluster_id": 5
+      "cluster_id": 4
      },
      {
       "isin": "LU1737653714",
       "name": "Amundi Euro Government Bond UCITS ETF Dist",
-      "cluster_id": 5
+      "cluster_id": 4
      }
     ]
    },
@@ -1762,12 +1725,12 @@
      {
       "isin": "IE000ESLTCW9",
       "name": "Invesco Euro Government Bond 7-10 Year UCITS ETF Acc",
-      "cluster_id": 33
+      "cluster_id": 31
      },
      {
       "isin": "IE00BGJWWW40",
       "name": "Invesco Euro Government Bond 7-10 Year UCITS ETF Dist",
-      "cluster_id": 1087
+      "cluster_id": 128
      }
     ]
    },
@@ -1778,12 +1741,12 @@
      {
       "isin": "IE0001PY6688",
       "name": "Franklin Euro IG Corporate UCITS ETF (Acc)",
-      "cluster_id": 385
+      "cluster_id": 398
      },
      {
       "isin": "IE000H0TSO96",
       "name": "Franklin Euro IG Corporate UCITS ETF",
-      "cluster_id": 2
+      "cluster_id": 1
      }
     ]
    },
@@ -1794,28 +1757,12 @@
      {
       "isin": "IE000G5ERG83",
       "name": "Xtrackers Euro Stoxx UCITS ETF 1C",
-      "cluster_id": 614
+      "cluster_id": 647
      },
      {
       "isin": "IE000I687JU4",
       "name": "Xtrackers Euro STOXX UCITS ETF 1D",
-      "cluster_id": 639
-     }
-    ]
-   },
-   {
-    "normalized_name": "euro stoxx 50 equal weight",
-    "hedged": 0,
-    "members": [
-     {
-      "isin": "IE00067X7JX0",
-      "name": "Invesco EURO STOXX 50 Equal Weight UCITS ETF Acc",
-      "cluster_id": 456
-     },
-     {
-      "isin": "IE000DB78H45",
-      "name": "Invesco EURO STOXX 50 Equal Weight UCITS ETF Dist",
-      "cluster_id": 572
+      "cluster_id": 674
      }
     ]
    },
@@ -1826,12 +1773,12 @@
      {
       "isin": "IE0002Y8CX98",
       "name": "WisdomTree Europe Defence UCITS ETF - EUR Acc",
-      "cluster_id": 407
+      "cluster_id": 422
      },
      {
       "isin": "IE000IAXNM41",
       "name": "iShares Europe Defence UCITS ETF EUR (Acc)",
-      "cluster_id": 644
+      "cluster_id": 679
      }
     ]
    },
@@ -1842,33 +1789,33 @@
      {
       "isin": "IE00000EF730",
       "name": "iShares Europe Equity Enhanced Active UCITS ETF EUR (Acc)",
-      "cluster_id": 358
+      "cluster_id": 370
      },
      {
       "isin": "IE00002ZKAP0",
       "name": "Xtrackers Europe Equity Enhanced Active UCITS ETF 1C",
-      "cluster_id": 360
+      "cluster_id": 372
      },
      {
       "isin": "IE000L1NIQD8",
       "name": "Amundi Europe Equity Enhanced Active UCITS ETF Acc",
-      "cluster_id": 683
+      "cluster_id": 716
      }
     ]
    },
    {
-    "normalized_name": "flexible income bond active",
+    "normalized_name": "european high yield corp bond active",
     "hedged": 0,
     "members": [
      {
-      "isin": "IE000NHAIBN0",
-      "name": "iShares € Flexible Income Bond Active UCITS ETF EUR (Dist)",
-      "cluster_id": 728
+      "isin": "IE000BC7K6I4",
+      "name": "iShares European High Yield Corp Bond Active UCITS ETF EUR (Acc)",
+      "cluster_id": 563
      },
      {
-      "isin": "IE000R7KKFN3",
-      "name": "iShares € Flexible Income Bond Active UCITS ETF EUR (Acc)",
-      "cluster_id": 783
+      "isin": "IE000GMEG2Q6",
+      "name": "iShares European High Yield Corp Bond Active UCITS ETF EUR (Dist)",
+      "cluster_id": 655
      }
     ]
    },
@@ -1879,12 +1826,12 @@
      {
       "isin": "LU1681040900",
       "name": "Amundi USD Floating Rate Corporate Bond ESG UCITS ETF Acc",
-      "cluster_id": 42
+      "cluster_id": 41
      },
      {
       "isin": "LU1681041114",
       "name": "Amundi EUR Floating Rate Corporate Bond ESG UCITS ETF Acc",
-      "cluster_id": 1
+      "cluster_id": 7
      }
     ]
    },
@@ -1895,22 +1842,22 @@
      {
       "isin": "IE00B810Q511",
       "name": "Vanguard FTSE 100 UCITS ETF - (GBP) Dist",
-      "cluster_id": 240
+      "cluster_id": 39
      },
      {
       "isin": "IE00BFMXYP42",
       "name": "Vanguard FTSE 100 UCITS ETF - (GBP) Acc",
-      "cluster_id": 1064
+      "cluster_id": 1084
      },
      {
       "isin": "LU0838780707",
       "name": "Xtrackers FTSE 100 UCITS ETF 1C",
-      "cluster_id": 55
+      "cluster_id": 39
      },
      {
       "isin": "LU1650492256",
       "name": "Amundi FTSE 100 UCITS ETF Dist",
-      "cluster_id": 240
+      "cluster_id": 1375
      }
     ]
    },
@@ -1921,37 +1868,37 @@
      {
       "isin": "IE0000QLH0G6",
       "name": "Invesco FTSE All-World UCITS ETF Dist",
-      "cluster_id": 23
+      "cluster_id": 19
      },
      {
       "isin": "IE000716YHJ7",
       "name": "Invesco FTSE All-World UCITS ETF Acc",
-      "cluster_id": 23
+      "cluster_id": 19
      },
      {
       "isin": "IE00097WZHZ9",
       "name": "iShares FTSE All World UCITS ETF USD (Acc)",
-      "cluster_id": 515
+      "cluster_id": 534
      },
      {
       "isin": "IE000L6ZMMC4",
       "name": "Xtrackers FTSE All-World UCITS ETF 1C",
-      "cluster_id": 688
+      "cluster_id": 721
      },
      {
       "isin": "IE000OL3XN92",
       "name": "iShares FTSE All World UCITS ETF USD (Dist)",
-      "cluster_id": 745
+      "cluster_id": 778
      },
      {
       "isin": "IE00B3RBWM25",
       "name": "Vanguard FTSE All-World UCITS ETF - (USD) Dist",
-      "cluster_id": 227
+      "cluster_id": 236
      },
      {
       "isin": "IE00BK5BQT80",
       "name": "Vanguard FTSE All-World UCITS ETF - (USD) Acc",
-      "cluster_id": 23
+      "cluster_id": 19
      }
     ]
    },
@@ -1962,12 +1909,12 @@
      {
       "isin": "IE0009A5ADV9",
       "name": "Vanguard FTSE All-World ex-U.S. UCITS ETF - (USD) Accumulating",
-      "cluster_id": 517
+      "cluster_id": 537
      },
      {
       "isin": "IE000G1H7OC0",
       "name": "Vanguard FTSE All-World ex-U.S. UCITS ETF - (USD) Distributing",
-      "cluster_id": 612
+      "cluster_id": 645
      }
     ]
    },
@@ -1978,12 +1925,12 @@
      {
       "isin": "IE00069H3LK0",
       "name": "Vanguard FTSE Developed Europe Small-Cap UCITS ETF - (EUR) Accumulating",
-      "cluster_id": 458
+      "cluster_id": 474
      },
      {
       "isin": "IE000K7PC2G4",
       "name": "Vanguard FTSE Developed Europe Small-Cap UCITS ETF - (EUR) Distributing",
-      "cluster_id": 670
+      "cluster_id": 703
      }
     ]
    },
@@ -1994,17 +1941,17 @@
      {
       "isin": "IE0004I037N4",
       "name": "Franklin FTSE Emerging Markets UCITS ETF",
-      "cluster_id": 157
+      "cluster_id": 159
      },
      {
       "isin": "IE00B3VVMM84",
       "name": "Vanguard FTSE Emerging Markets UCITS ETF - (USD) Dist",
-      "cluster_id": 964
+      "cluster_id": 992
      },
      {
       "isin": "IE00BK5BR733",
       "name": "Vanguard FTSE Emerging Markets UCITS ETF - (USD) Acc",
-      "cluster_id": 157
+      "cluster_id": 159
      }
     ]
    },
@@ -2015,12 +1962,12 @@
      {
       "isin": "IE000Q4J3CW6",
       "name": "Vanguard FTSE Eurozone UCITS ETF (EUR) - Accumulating",
-      "cluster_id": 768
+      "cluster_id": 803
      },
      {
       "isin": "IE000VH3JSL8",
       "name": "Vanguard FTSE Eurozone UCITS ETF (EUR) - Distributing",
-      "cluster_id": 853
+      "cluster_id": 885
      }
     ]
    },
@@ -2031,12 +1978,12 @@
      {
       "isin": "IE000CVUM3N6",
       "name": "Vanguard FTSE Global All-Cap UCITS ETF - (USD) Distributing",
-      "cluster_id": 564
+      "cluster_id": 595
      },
      {
       "isin": "IE000VAHT5T0",
       "name": "Vanguard FTSE Global All-Cap UCITS ETF - (USD) Accumulating",
-      "cluster_id": 847
+      "cluster_id": 878
      }
     ]
    },
@@ -2047,12 +1994,12 @@
      {
       "isin": "IE0007TPRF31",
       "name": "Vanguard FTSE Global Small-Cap UCITS ETF - (USD) Accumulating",
-      "cluster_id": 486
+      "cluster_id": 504
      },
      {
       "isin": "IE000F8RXD33",
       "name": "Vanguard FTSE Global Small-Cap UCITS ETF - (USD) Distributing",
-      "cluster_id": 601
+      "cluster_id": 631
      }
     ]
    },
@@ -2068,12 +2015,44 @@
      {
       "isin": "IE00B95PGT31",
       "name": "Vanguard FTSE Japan UCITS ETF - (USD) Dist",
-      "cluster_id": 245
+      "cluster_id": 254
      },
      {
       "isin": "IE00BFMXYX26",
       "name": "Vanguard FTSE Japan UCITS ETF - (USD) Acc",
       "cluster_id": 43
+     }
+    ]
+   },
+   {
+    "normalized_name": "gerd kommer multi asset strategy",
+    "hedged": 0,
+    "members": [
+     {
+      "isin": "IE0001G0A004",
+      "name": "L&G Gerd Kommer Multi Asset Strategy UCITS ETF - EUR Acc",
+      "cluster_id": 392
+     },
+     {
+      "isin": "IE0006NJAJS2",
+      "name": "L&G Gerd Kommer Multi Asset Strategy UCITS ETF - EUR Dist",
+      "cluster_id": 486
+     }
+    ]
+   },
+   {
+    "normalized_name": "global defined return autocallable active",
+    "hedged": 0,
+    "members": [
+     {
+      "isin": "IE000FAQE2B1",
+      "name": "WisdomTree Global Defined Return Autocallable Active UCITS ETF - USD Acc",
+      "cluster_id": 634
+     },
+     {
+      "isin": "IE000W2XZ560",
+      "name": "WisdomTree Global Defined Return Autocallable Active UCITS ETF - USD",
+      "cluster_id": 897
      }
     ]
    },
@@ -2084,12 +2063,12 @@
      {
       "isin": "IE000CO65C82",
       "name": "WisdomTree Global High Dividend UCITS ETF - USD Acc",
-      "cluster_id": 559
+      "cluster_id": 589
      },
      {
       "isin": "IE000Q0CAPZ0",
       "name": "WisdomTree Global High Dividend UCITS ETF - USD",
-      "cluster_id": 763
+      "cluster_id": 799
      }
     ]
    },
@@ -2100,12 +2079,12 @@
      {
       "isin": "IE000CK5G8J7",
       "name": "iShares Global Infrastructure UCITS ETF USD (Acc)",
-      "cluster_id": 555
+      "cluster_id": 584
      },
      {
       "isin": "IE00B1FZS467",
       "name": "iShares Global Infrastructure UCITS ETF USD (Dist)",
-      "cluster_id": 945
+      "cluster_id": 975
      }
     ]
    },
@@ -2116,12 +2095,12 @@
      {
       "isin": "IE00BZ56RN96",
       "name": "WisdomTree Global Quality Dividend Growth UCITS ETF - USD",
-      "cluster_id": 1282
+      "cluster_id": 1300
      },
      {
       "isin": "IE00BZ56SW52",
       "name": "WisdomTree Global Quality Dividend Growth UCITS ETF - USD Acc",
-      "cluster_id": 1283
+      "cluster_id": 1301
      }
     ]
    },
@@ -2132,12 +2111,12 @@
      {
       "isin": "IE0005AJA0P1",
       "name": "L&G Global Quality Dividends UCITS ETF - USD Dist",
-      "cluster_id": 437
+      "cluster_id": 455
      },
      {
       "isin": "IE000MRIQ479",
       "name": "L&G Global Quality Dividends UCITS ETF - USD Acc",
-      "cluster_id": 716
+      "cluster_id": 752
      }
     ]
    },
@@ -2148,12 +2127,28 @@
      {
       "isin": "IE0003ZXNJY5",
       "name": "iShares Global Timber & Forestry UCITS ETF USD (Acc)",
-      "cluster_id": 421
+      "cluster_id": 437
      },
      {
       "isin": "IE00B27YCF74",
       "name": "iShares Global Timber & Forestry UCITS ETF USD (Dist)",
-      "cluster_id": 954
+      "cluster_id": 984
+     }
+    ]
+   },
+   {
+    "normalized_name": "govt bond active",
+    "hedged": 0,
+    "members": [
+     {
+      "isin": "IE0004DOXNW4",
+      "name": "iShares € Govt Bond Active UCITS ETF EUR (Acc)",
+      "cluster_id": 442
+     },
+     {
+      "isin": "IE000Y72CV05",
+      "name": "iShares € Govt Bond Active UCITS ETF EUR (Dist)",
+      "cluster_id": 938
      }
     ]
    },
@@ -2164,12 +2159,12 @@
      {
       "isin": "LU1681046774",
       "name": "Amundi Govt Bond Lowest Rated Euro Investment Grade UCITS ETF DR - EUR (C)",
-      "cluster_id": 41
+      "cluster_id": 4
      },
      {
       "isin": "LU1681046857",
       "name": "Amundi Govt Bond Lowest Rated Euro Investment Grade UCITS ETF DR - EUR (D)",
-      "cluster_id": 1359
+      "cluster_id": 1383
      }
     ]
    },
@@ -2180,12 +2175,12 @@
      {
       "isin": "IE00B4PY7Y77",
       "name": "iShares $ High Yield Corp Bond UCITS ETF USD (Dist)",
-      "cluster_id": 97
+      "cluster_id": 1003
      },
      {
       "isin": "IE00B66F4759",
       "name": "iShares € High Yield Corp Bond UCITS ETF EUR (Dist)",
-      "cluster_id": 19
+      "cluster_id": 50
      }
     ]
    },
@@ -2196,32 +2191,42 @@
      {
       "isin": "IE0007XDORZ1",
       "name": "Vanguard USD High Yield Corporate Bond UCITS ETF - (USD) Distributing",
-      "cluster_id": 490
+      "cluster_id": 508
+     },
+     {
+      "isin": "IE000BHNZ4V0",
+      "name": "Vanguard EUR High Yield Corporate Bond UCITS ETF - (EUR) Distributing",
+      "cluster_id": 565
+     },
+     {
+      "isin": "IE000GL5QEA4",
+      "name": "Vanguard EUR High Yield Corporate Bond UCITS ETF - (EUR) Accumulating",
+      "cluster_id": 653
      },
      {
       "isin": "IE000TF6B304",
       "name": "Vanguard USD High Yield Corporate Bond UCITS ETF - (USD) Accumulating",
-      "cluster_id": 815
+      "cluster_id": 850
      },
      {
       "isin": "IE00BDR5HM97",
       "name": "Xtrackers USD High Yield Corporate Bond UCITS ETF 1D",
-      "cluster_id": 90
+      "cluster_id": 57
      },
      {
       "isin": "LU1109942653",
       "name": "Xtrackers II EUR High Yield Corporate Bond UCITS ETF 1D",
-      "cluster_id": 19
+      "cluster_id": 50
      },
      {
       "isin": "LU1109943388",
       "name": "Xtrackers II EUR High Yield Corporate Bond UCITS ETF 1C",
-      "cluster_id": 19
+      "cluster_id": 50
      },
      {
       "isin": "LU2970735911",
       "name": "Amundi EUR High Yield Corporate Bond UCITS ETF Acc",
-      "cluster_id": 19
+      "cluster_id": 50
      }
     ]
    },
@@ -2232,17 +2237,17 @@
      {
       "isin": "IE00053WDH64",
       "name": "Invesco Hydrogen Economy UCITS ETF Acc",
-      "cluster_id": 435
+      "cluster_id": 453
      },
      {
       "isin": "IE00BMDH1538",
       "name": "VanEck Hydrogen Economy UCITS ETF",
-      "cluster_id": 1189
+      "cluster_id": 1207
      },
      {
       "isin": "IE00BMYDM794",
       "name": "L&G Hydrogen Economy UCITS ETF - USD Acc",
-      "cluster_id": 1209
+      "cluster_id": 1226
      }
     ]
    },
@@ -2253,22 +2258,22 @@
      {
       "isin": "IE0007UPSEA3",
       "name": "iShares iBonds Dec 2026 Term $ Corp UCITS ETF USD (Dist)",
-      "cluster_id": 57
+      "cluster_id": 176
      },
      {
       "isin": "IE000BWITBP9",
       "name": "iShares iBonds Dec 2026 Term $ Corp UCITS ETF USD (Acc)",
-      "cluster_id": 57
+      "cluster_id": 176
      },
      {
       "isin": "IE000SIZJ2B2",
       "name": "iShares iBonds Dec 2026 Term € Corp UCITS ETF EUR (Dist)",
-      "cluster_id": 10
+      "cluster_id": 22
      },
      {
       "isin": "IE000WA6L436",
       "name": "iShares iBonds Dec 2026 Term € Corp UCITS ETF EUR (Acc)",
-      "cluster_id": 10
+      "cluster_id": 22
      }
     ]
    },
@@ -2279,22 +2284,22 @@
      {
       "isin": "IE000H5X52W8",
       "name": "iShares iBonds Dec 2027 Term € Corp UCITS ETF EUR (Dist)",
-      "cluster_id": 10
+      "cluster_id": 33
      },
      {
       "isin": "IE000I1D7D10",
       "name": "iShares iBonds Dec 2027 Term $ Corp UCITS ETF USD (Acc)",
-      "cluster_id": 57
+      "cluster_id": 204
      },
      {
       "isin": "IE000I1Q42S9",
       "name": "iShares iBonds Dec 2027 Term $ Corp UCITS ETF USD (Dist)",
-      "cluster_id": 637
+      "cluster_id": 204
      },
      {
       "isin": "IE000ZOI8OK5",
       "name": "iShares iBonds Dec 2027 Term € Corp UCITS ETF EUR (Acc)",
-      "cluster_id": 10
+      "cluster_id": 33
      }
     ]
    },
@@ -2305,70 +2310,22 @@
      {
       "isin": "IE0000UJ3480",
       "name": "iShares iBonds Dec 2028 Term $ Corp UCITS ETF USD (Acc)",
-      "cluster_id": 84
+      "cluster_id": 90
      },
      {
       "isin": "IE0000VITHT2",
       "name": "iShares iBonds Dec 2028 Term $ Corp UCITS ETF USD (Dist)",
-      "cluster_id": 84
+      "cluster_id": 90
      },
      {
       "isin": "IE000264WWY0",
       "name": "iShares iBonds Dec 2028 Term € Corp UCITS ETF EUR (Dist)",
-      "cluster_id": 15
+      "cluster_id": 11
      },
      {
       "isin": "IE0008UEVOE0",
       "name": "iShares iBonds Dec 2028 Term € Corp UCITS ETF EUR (Acc)",
-      "cluster_id": 15
-     }
-    ]
-   },
-   {
-    "normalized_name": "ibonds dec 2028 term corp crossover",
-    "hedged": 0,
-    "members": [
-     {
-      "isin": "IE0003HV7CS6",
-      "name": "iShares iBonds Dec 2028 Term € Corp Crossover UCITS ETF EUR (Acc)",
-      "cluster_id": 414
-     },
-     {
-      "isin": "IE000Q0UH3Y7",
-      "name": "iShares iBonds Dec 2028 Term € Corp Crossover UCITS ETF EUR (Dist)",
-      "cluster_id": 765
-     }
-    ]
-   },
-   {
-    "normalized_name": "ibonds dec 2029 term corp crossover",
-    "hedged": 0,
-    "members": [
-     {
-      "isin": "IE000BUSGFL9",
-      "name": "iShares iBonds Dec 2029 Term € Corp Crossover UCITS ETF EUR (Dist)",
-      "cluster_id": 544
-     },
-     {
-      "isin": "IE000UJSC3C9",
-      "name": "iShares iBonds Dec 2029 Term € Corp Crossover UCITS ETF EUR (Acc)",
-      "cluster_id": 831
-     }
-    ]
-   },
-   {
-    "normalized_name": "ibonds dec 2035 term corp",
-    "hedged": 0,
-    "members": [
-     {
-      "isin": "IE000O1FWAW6",
-      "name": "iShares iBonds Dec 2035 Term € Corp UCITS ETF EUR (Acc)",
-      "cluster_id": 735
-     },
-     {
-      "isin": "IE000WLR06P0",
-      "name": "iShares iBonds Dec 2035 Term € Corp UCITS ETF EUR (Dist)",
-      "cluster_id": 873
+      "cluster_id": 11
      }
     ]
    },
@@ -2379,12 +2336,12 @@
      {
       "isin": "IE000AD2AYN2",
       "name": "iShares iBonds Dec 2036 Term € Corp UCITS ETF EUR (Acc)",
-      "cluster_id": 526
+      "cluster_id": 548
      },
      {
       "isin": "IE000RQJBQI6",
       "name": "iShares iBonds Dec 2036 Term € Corp UCITS ETF EUR (Dist)",
-      "cluster_id": 794
+      "cluster_id": 829
      }
     ]
    },
@@ -2395,12 +2352,12 @@
      {
       "isin": "IE0007SRI1C7",
       "name": "iShares iBonds Dec 2037 Term € Corp UCITS ETF EUR (Acc)",
-      "cluster_id": 485
+      "cluster_id": 503
      },
      {
       "isin": "IE000PWSK6H1",
       "name": "iShares iBonds Dec 2037 Term € Corp UCITS ETF EUR (Dist)",
-      "cluster_id": 761
+      "cluster_id": 797
      }
     ]
    },
@@ -2411,12 +2368,12 @@
      {
       "isin": "IE000M284BG0",
       "name": "Invesco EUR IG Corporate Bond Active UCITS ETF Acc",
-      "cluster_id": 702
+      "cluster_id": 736
      },
      {
       "isin": "IE000Z6C4D62",
       "name": "Invesco EUR IG Corporate Bond Active UCITS ETF Dist",
-      "cluster_id": 928
+      "cluster_id": 959
      }
     ]
    },
@@ -2432,7 +2389,7 @@
      {
       "isin": "IE00BF51K249",
       "name": "Invesco EUR IG Corporate Bond ESG UCITS ETF Dist",
-      "cluster_id": 2
+      "cluster_id": 1
      }
     ]
    },
@@ -2443,12 +2400,12 @@
      {
       "isin": "IE0003B9KF87",
       "name": "Invesco EUR IG Corporate Bond Short Duration Active UCITS ETF Acc",
-      "cluster_id": 411
+      "cluster_id": 427
      },
      {
       "isin": "IE000XE5BZ07",
       "name": "Invesco EUR IG Corporate Bond Short Duration Active UCITS ETF Dist",
-      "cluster_id": 891
+      "cluster_id": 922
      }
     ]
    },
@@ -2459,12 +2416,12 @@
      {
       "isin": "IE0001KPAXU3",
       "name": "Invesco EUR IG Corporate Bond Yield Plus UCITS ETF Dist",
-      "cluster_id": 383
+      "cluster_id": 396
      },
      {
       "isin": "IE0005F2R613",
       "name": "Invesco EUR IG Corporate Bond Yield Plus UCITS ETF Acc",
-      "cluster_id": 442
+      "cluster_id": 460
      }
     ]
    },
@@ -2475,12 +2432,28 @@
      {
       "isin": "IE000YSUEJ32",
       "name": "L&G India INR Government Bond UCITS ETF - USD Acc",
-      "cluster_id": 160
+      "cluster_id": 162
      },
      {
       "isin": "IE00BL6K6H97",
       "name": "L&G India INR Government Bond UCITS ETF - USD Dist",
-      "cluster_id": 1147
+      "cluster_id": 1165
+     }
+    ]
+   },
+   {
+    "normalized_name": "investment grade corp bond active",
+    "hedged": 0,
+    "members": [
+     {
+      "isin": "IE000N66MWZ0",
+      "name": "iShares € Investment Grade Corp Bond Active UCITS ETF EUR (Acc)",
+      "cluster_id": 757
+     },
+     {
+      "isin": "IE000XD7CZB2",
+      "name": "iShares € Investment Grade Corp Bond Active UCITS ETF EUR (Dist)",
+      "cluster_id": 920
      }
     ]
    },
@@ -2491,12 +2464,12 @@
      {
       "isin": "IE00BFXR5T61",
       "name": "L&G Japan Equity UCITS ETF - USD Acc",
-      "cluster_id": 245
+      "cluster_id": 254
      },
      {
       "isin": "IE00BYQCZN58",
       "name": "WisdomTree Japan Equity UCITS ETF - USD Acc",
-      "cluster_id": 1254
+      "cluster_id": 1271
      }
     ]
    },
@@ -2507,12 +2480,12 @@
      {
       "isin": "IE00BVXC4854",
       "name": "WisdomTree Japan Equity UCITS ETF - USD Hedged",
-      "cluster_id": 1244
+      "cluster_id": 1261
      },
      {
       "isin": "IE00BYQCZJ13",
       "name": "WisdomTree Japan Equity UCITS ETF - EUR Hedged Acc",
-      "cluster_id": 1253
+      "cluster_id": 1270
      }
     ]
    },
@@ -2523,12 +2496,12 @@
      {
       "isin": "IE0002VU15G5",
       "name": "JPM All Country Research Enhanced Index Equity Paris Aligned Active UCITS ETF - USD (acc)",
-      "cluster_id": 405
+      "cluster_id": 420
      },
      {
       "isin": "IE00063SATO1",
       "name": "JPM All Country Research Enhanced Index Equity Paris Aligned Active UCITS ETF - EUR (acc)",
-      "cluster_id": 452
+      "cluster_id": 469
      }
     ]
    },
@@ -2544,7 +2517,7 @@
      {
       "isin": "IE00BF59RX87",
       "name": "JPM EUR Corporate Bond Research Enhanced Index (ESG) UCITS ETF - EUR (acc)",
-      "cluster_id": 2
+      "cluster_id": 1
      }
     ]
    },
@@ -2555,12 +2528,12 @@
      {
       "isin": "IE0000BNORX6",
       "name": "JPM Europe Equity Premium Income Active UCITS ETF - EUR (acc)",
-      "cluster_id": 363
+      "cluster_id": 375
      },
      {
       "isin": "IE00064TWYK9",
       "name": "JPM Europe Equity Premium Income Active UCITS ETF - EUR (dist)",
-      "cluster_id": 454
+      "cluster_id": 471
      }
     ]
    },
@@ -2571,17 +2544,33 @@
      {
       "isin": "IE000245C884",
       "name": "JPM Global Equity Active UCITS ETF - USD (dist)",
-      "cluster_id": 394
+      "cluster_id": 407
      },
      {
       "isin": "IE0009OCO2W4",
       "name": "JPM Global Equity Active UCITS ETF - USD (acc)",
-      "cluster_id": 520
+      "cluster_id": 541
      },
      {
       "isin": "IE000MTYM4K8",
       "name": "JPM Global Equity Active UCITS ETF - EUR (acc)",
-      "cluster_id": 718
+      "cluster_id": 753
+     }
+    ]
+   },
+   {
+    "normalized_name": "jpm global equity multi factor",
+    "hedged": 0,
+    "members": [
+     {
+      "isin": "IE000A9QKUV7",
+      "name": "JPM Global Equity Multi-Factor UCITS ETF - USD (dist)",
+      "cluster_id": 547
+     },
+     {
+      "isin": "IE00BJRCLL96",
+      "name": "JPM Global Equity Multi-Factor UCITS ETF - USD (acc)",
+      "cluster_id": 1132
      }
     ]
    },
@@ -2592,12 +2581,33 @@
      {
       "isin": "IE0006FBEDB6",
       "name": "JPM Global ex US Research Enhanced Index Equity Active UCITS ETF - USD (acc)",
-      "cluster_id": 462
+      "cluster_id": 477
      },
      {
       "isin": "IE000QC2YB58",
       "name": "JPM Global ex US Research Enhanced Index Equity Active UCITS ETF - USD (dist)",
-      "cluster_id": 771
+      "cluster_id": 806
+     }
+    ]
+   },
+   {
+    "normalized_name": "jpm global value equity active",
+    "hedged": 0,
+    "members": [
+     {
+      "isin": "IE000G0WIW87",
+      "name": "JPM Global Value Equity Active UCITS ETF - USD (acc)",
+      "cluster_id": 644
+     },
+     {
+      "isin": "IE000RIDIUL7",
+      "name": "JPM Global Value Equity Active UCITS ETF - EUR (acc)",
+      "cluster_id": 824
+     },
+     {
+      "isin": "IE000U3GWG46",
+      "name": "JPM Global Value Equity Active UCITS ETF - USD (dist)",
+      "cluster_id": 861
      }
     ]
    },
@@ -2608,22 +2618,22 @@
      {
       "isin": "IE000IEOQSJ3",
       "name": "JPM EUR High Yield Bond Active UCITS ETF - EUR (acc)",
-      "cluster_id": 19
+      "cluster_id": 47
      },
      {
       "isin": "IE000LZI2UH4",
       "name": "JPM USD High Yield Bond Active UCITS ETF - USD (acc)",
-      "cluster_id": 97
+      "cluster_id": 57
      },
      {
       "isin": "IE000R88UVN6",
       "name": "JPM USD High Yield Bond Active UCITS ETF - USD (dist)",
-      "cluster_id": 97
+      "cluster_id": 57
      },
      {
       "isin": "IE000YSJPNV8",
       "name": "JPM EUR High Yield Bond Active UCITS ETF - EUR (dist)",
-      "cluster_id": 19
+      "cluster_id": 47
      }
     ]
    },
@@ -2634,49 +2644,12 @@
      {
       "isin": "IE000CQMYME2",
       "name": "JPM USD High Yield Bond Active UCITS ETF - EUR Hedged (acc)",
-      "cluster_id": 561
+      "cluster_id": 191
      },
      {
       "isin": "IE000R7DCW45",
       "name": "JPM USD High Yield Bond Active UCITS ETF - EUR Hedged (dist)",
-      "cluster_id": 782
-     }
-    ]
-   },
-   {
-    "normalized_name": "jpm nasdaq equity premium income active",
-    "hedged": 0,
-    "members": [
-     {
-      "isin": "IE0006CJGQR9",
-      "name": "JPM Nasdaq Equity Premium Income Active UCITS ETF - EUR (dist)",
-      "cluster_id": 459
-     },
-     {
-      "isin": "IE000N6I8IU2",
-      "name": "JPM Nasdaq Equity Premium Income Active UCITS ETF - USD (acc)",
-      "cluster_id": 209
-     },
-     {
-      "isin": "IE000U9J8HX9",
-      "name": "JPM Nasdaq Equity Premium Income Active UCITS ETF - USD (dist)",
-      "cluster_id": 209
-     }
-    ]
-   },
-   {
-    "normalized_name": "jpm nasdaq hedged equity laddered overlay active",
-    "hedged": 1,
-    "members": [
-     {
-      "isin": "IE0006UQKVQ0",
-      "name": "JPM Nasdaq Hedged Equity Laddered Overlay Active UCITS ETF - USD (dist)",
-      "cluster_id": 470
-     },
-     {
-      "isin": "IE000JIPY1U8",
-      "name": "JPM Nasdaq Hedged Equity Laddered Overlay Active UCITS ETF - USD (acc)",
-      "cluster_id": 659
+      "cluster_id": 818
      }
     ]
    },
@@ -2687,54 +2660,17 @@
      {
       "isin": "IE00BD9MMF62",
       "name": "JPM EUR Ultra-Short Income UCITS ETF - EUR (acc)",
-      "cluster_id": 1
+      "cluster_id": 7
      },
      {
       "isin": "IE00BDFC6Q91",
       "name": "JPM USD Ultra-Short Income UCITS ETF - USD (dist)",
-      "cluster_id": 12
+      "cluster_id": 24
      },
      {
       "isin": "IE00BG8BCY43",
       "name": "JPM USD Ultra-Short Income UCITS ETF - USD (acc)",
-      "cluster_id": 12
-     }
-    ]
-   },
-   {
-    "normalized_name": "jpm us equity premium income active",
-    "hedged": 0,
-    "members": [
-     {
-      "isin": "IE0000EAPBT6",
-      "name": "JPM US Equity Premium Income Active UCITS ETF - USD (acc)",
-      "cluster_id": 147
-     },
-     {
-      "isin": "IE000RE0SQM6",
-      "name": "JPM US Equity Premium Income Active UCITS ETF - EUR (dist)",
-      "cluster_id": 789
-     },
-     {
-      "isin": "IE000U5MJOZ6",
-      "name": "JPM US Equity Premium Income Active UCITS ETF - USD (dist)",
-      "cluster_id": 147
-     }
-    ]
-   },
-   {
-    "normalized_name": "jpm us hedged equity laddered overlay active",
-    "hedged": 1,
-    "members": [
-     {
-      "isin": "IE000K4JG8P9",
-      "name": "JPM US Hedged Equity Laddered Overlay Active UCITS ETF - USD (dist)",
-      "cluster_id": 669
-     },
-     {
-      "isin": "IE000VAZZYM3",
-      "name": "JPM US Hedged Equity Laddered Overlay Active UCITS ETF - USD (acc)",
-      "cluster_id": 848
+      "cluster_id": 24
      }
     ]
    },
@@ -2745,17 +2681,17 @@
      {
       "isin": "FR0011857234",
       "name": "Amundi MDAX UCITS ETF Dist",
-      "cluster_id": 49
+      "cluster_id": 51
      },
      {
       "isin": "FR0014015ZN2",
       "name": "Amundi MDAX UCITS ETF Acc",
-      "cluster_id": 356
+      "cluster_id": 368
      },
      {
       "isin": "IE00BHJYDV33",
       "name": "Invesco MDAX UCITS ETF Acc",
-      "cluster_id": 49
+      "cluster_id": 51
      }
     ]
    },
@@ -2766,12 +2702,12 @@
      {
       "isin": "IE0004U3TX15",
       "name": "L&G Metaverse UCITS ETF - USD Acc",
-      "cluster_id": 430
+      "cluster_id": 449
      },
      {
       "isin": "IE000RN58M26",
       "name": "iShares Metaverse UCITS ETF USD (Acc)",
-      "cluster_id": 792
+      "cluster_id": 827
      }
     ]
    },
@@ -2782,12 +2718,108 @@
      {
       "isin": "IE00B0M63730",
       "name": "iShares MSCI AC Far East ex-Japan UCITS ETF USD (Dist)",
-      "cluster_id": 943
+      "cluster_id": 973
      },
      {
       "isin": "IE00BKPX3K41",
       "name": "iShares MSCI AC Far East ex-Japan UCITS ETF USD (Acc)",
-      "cluster_id": 1130
+      "cluster_id": 1147
+     }
+    ]
+   },
+   {
+    "normalized_name": "msci ac world",
+    "hedged": 0,
+    "members": [
+     {
+      "isin": "IE0003XN6812",
+      "name": "Xtrackers MSCI AC World UCITS ETF 1C",
+      "cluster_id": 434
+     },
+     {
+      "isin": "IE000980PLQ4",
+      "name": "Xtrackers MSCI AC World UCITS ETF 1D",
+      "cluster_id": 535
+     }
+    ]
+   },
+   {
+    "normalized_name": "msci ac world screened",
+    "hedged": 0,
+    "members": [
+     {
+      "isin": "IE000B9E2499",
+      "name": "Xtrackers MSCI AC World Screened UCITS ETF",
+      "cluster_id": 561
+     },
+     {
+      "isin": "IE00BGHQ0G80",
+      "name": "Xtrackers MSCI AC World Screened UCITS ETF 1C",
+      "cluster_id": 219
+     }
+    ]
+   },
+   {
+    "normalized_name": "msci acwi",
+    "hedged": 0,
+    "members": [
+     {
+      "isin": "IE000B92KXM1",
+      "name": "Amundi MSCI ACWI II UCITS ETF Acc",
+      "cluster_id": 560
+     },
+     {
+      "isin": "IE00B6R52259",
+      "name": "iShares MSCI ACWI UCITS ETF USD (Acc)",
+      "cluster_id": 19
+     }
+    ]
+   },
+   {
+    "normalized_name": "msci acwi screened",
+    "hedged": 0,
+    "members": [
+     {
+      "isin": "IE0000ZVYDH0",
+      "name": "Amundi MSCI ACWI Screened UCITS ETF Acc",
+      "cluster_id": 386
+     },
+     {
+      "isin": "IE000SNWS0L0",
+      "name": "iShares MSCI ACWI Screened UCITS ETF USD (Acc)",
+      "cluster_id": 219
+     }
+    ]
+   },
+   {
+    "normalized_name": "msci all country imi",
+    "hedged": 0,
+    "members": [
+     {
+      "isin": "IE000DV7C2N9",
+      "name": "Franklin MSCI All Country IMI UCITS ETF USD (Acc)",
+      "cluster_id": 609
+     },
+     {
+      "isin": "IE000PGO3MB3",
+      "name": "Franklin MSCI All Country IMI UCITS ETF EUR (Acc)",
+      "cluster_id": 791
+     }
+    ]
+   },
+   {
+    "normalized_name": "msci all country world high dividend",
+    "hedged": 0,
+    "members": [
+     {
+      "isin": "IE000AYSM5S3",
+      "name": "iShares MSCI All Country World High Dividend UCITS ETF USD (Dist)",
+      "cluster_id": 557
+     },
+     {
+      "isin": "IE000GPMZ080",
+      "name": "iShares MSCI All Country World High Dividend UCITS ETF USD (Acc)",
+      "cluster_id": 656
      }
     ]
    },
@@ -2798,17 +2830,17 @@
      {
       "isin": "IE00B0M63516",
       "name": "iShares MSCI Brazil UCITS ETF USD (Dist)",
-      "cluster_id": 942
+      "cluster_id": 972
      },
      {
       "isin": "LU0292109344",
       "name": "Xtrackers MSCI Brazil UCITS ETF 1C",
-      "cluster_id": 294
+      "cluster_id": 307
      },
      {
       "isin": "LU1900066207",
       "name": "Amundi MSCI Brazil UCITS ETF Acc",
-      "cluster_id": 294
+      "cluster_id": 307
      }
     ]
    },
@@ -2817,44 +2849,39 @@
     "hedged": 0,
     "members": [
      {
-      "isin": "FR0011720911",
-      "name": "Amundi MSCI China A UCITS ETF Acc",
-      "cluster_id": 353
-     },
-     {
       "isin": "IE00BJ5JPG56",
       "name": "iShares MSCI China UCITS ETF USD (Acc)",
-      "cluster_id": 266
+      "cluster_id": 277
      },
      {
       "isin": "IE00BQT3WG13",
       "name": "iShares MSCI China A UCITS ETF USD (Acc)",
-      "cluster_id": 1231
+      "cluster_id": 1248
      },
      {
       "isin": "LU0292109856",
       "name": "Xtrackers MSCI China A UCITS ETF 1C",
-      "cluster_id": 1303
+      "cluster_id": 1326
      },
      {
       "isin": "LU0514695690",
       "name": "Xtrackers MSCI China UCITS ETF 1C",
-      "cluster_id": 1327
+      "cluster_id": 1351
      },
      {
       "isin": "LU1841731745",
       "name": "Amundi MSCI China UCITS ETF Acc",
-      "cluster_id": 1368
+      "cluster_id": 1392
      },
      {
       "isin": "LU2456436083",
       "name": "Xtrackers MSCI China UCITS ETF 1D",
-      "cluster_id": 266
+      "cluster_id": 277
      },
      {
       "isin": "LU2572256746",
       "name": "Amundi MSCI China A II UCITS ETF Dist",
-      "cluster_id": 1413
+      "cluster_id": 1433
      }
     ]
    },
@@ -2865,17 +2892,17 @@
      {
       "isin": "IE000S3N6R34",
       "name": "iShares MSCI EM Swap UCITS ETF USD (Acc)",
-      "cluster_id": 798
+      "cluster_id": 832
      },
      {
       "isin": "IE00B0M63177",
       "name": "iShares MSCI EM UCITS ETF USD (Dist)",
-      "cluster_id": 11
+      "cluster_id": 67
      },
      {
       "isin": "IE00B4L5YC18",
       "name": "iShares MSCI EM UCITS ETF USD (Acc)",
-      "cluster_id": 11
+      "cluster_id": 27
      }
     ]
    },
@@ -2886,17 +2913,17 @@
      {
       "isin": "IE00B466KX20",
       "name": "SPDR MSCI EM Asia UCITS ETF",
-      "cluster_id": 970
+      "cluster_id": 998
      },
      {
       "isin": "IE00B5L8K969",
       "name": "iShares MSCI EM Asia UCITS ETF USD (Acc)",
-      "cluster_id": 983
+      "cluster_id": 1012
      },
      {
       "isin": "LU1681044480",
       "name": "Amundi MSCI Em Asia UCITS ETF - EUR (C)",
-      "cluster_id": 1355
+      "cluster_id": 1380
      }
     ]
    },
@@ -2907,12 +2934,12 @@
      {
       "isin": "IE00B27YCK28",
       "name": "iShares MSCI EM Latin America UCITS ETF USD (Dist)",
-      "cluster_id": 955
+      "cluster_id": 985
      },
      {
       "isin": "LU1681045024",
       "name": "Amundi MSCI EM Latin America UCITS ETF - EUR (C)",
-      "cluster_id": 1356
+      "cluster_id": 1381
      }
     ]
    },
@@ -2923,47 +2950,47 @@
      {
       "isin": "FR0010429068",
       "name": "Amundi MSCI Emerging Markets III UCITS ETF EUR Acc",
-      "cluster_id": 11
+      "cluster_id": 27
      },
      {
       "isin": "IE000GWA2J58",
       "name": "Xtrackers MSCI Emerging Markets UCITS ETF 1D",
-      "cluster_id": 11
+      "cluster_id": 27
      },
      {
       "isin": "IE00B3DWVS88",
       "name": "Invesco MSCI Emerging Markets UCITS ETF Acc",
-      "cluster_id": 960
+      "cluster_id": 990
      },
      {
       "isin": "IE00B469F816",
       "name": "SPDR MSCI Emerging Markets UCITS ETF",
-      "cluster_id": 11
+      "cluster_id": 67
      },
      {
       "isin": "IE00BTJRMP35",
       "name": "Xtrackers MSCI Emerging Markets UCITS ETF 1C",
-      "cluster_id": 11
+      "cluster_id": 27
      },
      {
       "isin": "LU0292107645",
       "name": "Xtrackers MSCI Emerging Markets Swap UCITS ETF 1C",
-      "cluster_id": 11
+      "cluster_id": 67
      },
      {
       "isin": "LU1681045370",
       "name": "Amundi MSCI Emerging Markets UCITS ETF - EUR (C)",
-      "cluster_id": 11
+      "cluster_id": 27
      },
      {
       "isin": "LU2573966905",
       "name": "Amundi MSCI Emerging Markets II UCITS ETF Dist",
-      "cluster_id": 11
+      "cluster_id": 27
      },
      {
       "isin": "LU2675291913",
       "name": "Xtrackers MSCI Emerging Markets Swap UCITS ETF 1D",
-      "cluster_id": 11
+      "cluster_id": 67
      }
     ]
    },
@@ -2974,12 +3001,12 @@
      {
       "isin": "LU1861138961",
       "name": "Amundi MSCI Emerging Markets SRI Climate Paris Aligned UCITS ETF DR (C)",
-      "cluster_id": 1371
+      "cluster_id": 1395
      },
      {
       "isin": "LU2059756754",
       "name": "Amundi MSCI Emerging Markets SRI Climate Paris Aligned UCITS ETF DR (D)",
-      "cluster_id": 1391
+      "cluster_id": 1414
      }
     ]
    },
@@ -2990,12 +3017,12 @@
      {
       "isin": "IE00BHZPHZ28",
       "name": "iShares MSCI EMU ESG Enhanced CTB UCITS ETF EUR (Dist)",
-      "cluster_id": 1098
+      "cluster_id": 1114
      },
      {
       "isin": "IE00BHZPJ015",
       "name": "iShares MSCI EMU ESG Enhanced CTB UCITS ETF EUR (Acc)",
-      "cluster_id": 261
+      "cluster_id": 272
      }
     ]
    },
@@ -3006,12 +3033,48 @@
      {
       "isin": "FR0010717090",
       "name": "Amundi ETF MSCI EMU High Dividend UCITS ETF - EUR",
-      "cluster_id": 347
+      "cluster_id": 360
      },
      {
       "isin": "FR0014018VJ3",
       "name": "Amundi MSCI EMU High Dividend UCITS ETF Dist",
-      "cluster_id": 357
+      "cluster_id": 369
+     }
+    ]
+   },
+   {
+    "normalized_name": "msci europe",
+    "hedged": 0,
+    "members": [
+     {
+      "isin": "FR0010261198",
+      "name": "Amundi MSCI Europe II UCITS ETF Acc",
+      "cluster_id": 3
+     },
+     {
+      "isin": "IE0008C4DIF7",
+      "name": "Xtrackers MSCI Europe II UCITS ETF 1C",
+      "cluster_id": 517
+     },
+     {
+      "isin": "IE000GGP1Z50",
+      "name": "Xtrackers MSCI Europe II UCITS ETF 1D",
+      "cluster_id": 652
+     },
+     {
+      "isin": "IE00B60SWY32",
+      "name": "Invesco MSCI Europe UCITS ETF Acc",
+      "cluster_id": 3
+     },
+     {
+      "isin": "LU0274209237",
+      "name": "Xtrackers MSCI Europe UCITS ETF 1C",
+      "cluster_id": 3
+     },
+     {
+      "isin": "LU1242369327",
+      "name": "Xtrackers MSCI Europe UCITS ETF 1D",
+      "cluster_id": 3
      }
     ]
    },
@@ -3022,12 +3085,12 @@
      {
       "isin": "LU1681041973",
       "name": "Amundi MSCI Europe High Dividend Factor UCITS ETF - EUR (C)",
-      "cluster_id": 1354
+      "cluster_id": 1379
      },
      {
       "isin": "LU3402750635",
       "name": "Amundi MSCI Europe High Dividend Factor UCITS ETF Dist",
-      "cluster_id": 1476
+      "cluster_id": 1482
      }
     ]
    },
@@ -3038,12 +3101,12 @@
      {
       "isin": "LU0322253906",
       "name": "Xtrackers MSCI Europe Small Cap UCITS ETF 1C",
-      "cluster_id": 1313
+      "cluster_id": 1336
      },
      {
       "isin": "LU3456232308",
       "name": "Xtrackers MSCI Europe Small Cap UCITS ETF 1D",
-      "cluster_id": 1481
+      "cluster_id": 1488
      }
     ]
    },
@@ -3054,22 +3117,22 @@
      {
       "isin": "FR0010361683",
       "name": "Amundi MSCI India II UCITS ETF EUR Acc",
-      "cluster_id": 82
+      "cluster_id": 148
      },
      {
       "isin": "IE00BZCQB185",
       "name": "iShares MSCI India UCITS ETF USD (Acc)",
-      "cluster_id": 1286
+      "cluster_id": 1304
      },
      {
       "isin": "LU0514695187",
       "name": "Xtrackers MSCI India Swap UCITS ETF 1C",
-      "cluster_id": 82
+      "cluster_id": 1350
      },
      {
       "isin": "LU1681043086",
       "name": "Amundi MSCI India UCITS ETF - EUR (C)",
-      "cluster_id": 82
+      "cluster_id": 148
      }
     ]
    },
@@ -3080,12 +3143,12 @@
      {
       "isin": "LU0476289623",
       "name": "Xtrackers MSCI Indonesia Swap UCITS ETF 1C",
-      "cluster_id": 1322
+      "cluster_id": 1345
      },
      {
       "isin": "LU1900065811",
       "name": "Amundi MSCI Indonesia UCITS ETF Acc",
-      "cluster_id": 1373
+      "cluster_id": 1397
      }
     ]
    },
@@ -3096,42 +3159,42 @@
      {
       "isin": "IE00B02KXH56",
       "name": "iShares MSCI Japan UCITS ETF USD (Dist)",
-      "cluster_id": 17
+      "cluster_id": 15
      },
      {
       "isin": "IE00B53QDK08",
       "name": "iShares MSCI Japan UCITS ETF USD (Acc)",
-      "cluster_id": 17
+      "cluster_id": 15
      },
      {
       "isin": "IE00B60SX287",
       "name": "Invesco MSCI Japan UCITS ETF Acc",
-      "cluster_id": 17
+      "cluster_id": 15
      },
      {
       "isin": "IE00BZ0G8B96",
       "name": "SPDR MSCI Japan UCITS ETF",
-      "cluster_id": 17
+      "cluster_id": 15
      },
      {
       "isin": "LU0274209740",
       "name": "Xtrackers MSCI Japan UCITS ETF 1C",
-      "cluster_id": 17
+      "cluster_id": 15
      },
      {
       "isin": "LU1781541252",
       "name": "Amundi MSCI Japan UCITS ETF Acc",
-      "cluster_id": 17
+      "cluster_id": 15
      },
      {
       "isin": "LU2090063673",
       "name": "Amundi MSCI Japan UCITS ETF Dist",
-      "cluster_id": 1393
+      "cluster_id": 1416
      },
      {
       "isin": "LU2581375230",
       "name": "Xtrackers MSCI Japan UCITS ETF 1D",
-      "cluster_id": 17
+      "cluster_id": 15
      }
     ]
    },
@@ -3142,17 +3205,54 @@
      {
       "isin": "IE00B42Z5J44",
       "name": "iShares MSCI Japan EUR Hedged UCITS ETF (Acc)",
-      "cluster_id": 64
+      "cluster_id": 69
      },
      {
       "isin": "LU0659580079",
       "name": "Xtrackers MSCI Japan UCITS ETF 4C EUR Hedged",
-      "cluster_id": 1332
+      "cluster_id": 1356
      },
      {
       "isin": "LU2133056387",
       "name": "Amundi MSCI Japan UCITS ETF EUR Hedged Dist",
-      "cluster_id": 64
+      "cluster_id": 69
+     }
+    ]
+   },
+   {
+    "normalized_name": "msci japan sri",
+    "hedged": 0,
+    "members": [
+     {
+      "isin": "IE00BGDQ0V72",
+      "name": "iShares MSCI Japan SRI UCITS ETF USD (Dist)",
+      "cluster_id": 1102
+     },
+     {
+      "isin": "IE00BYX8XC17",
+      "name": "iShares MSCI Japan SRI UCITS ETF USD (Acc)",
+      "cluster_id": 1283
+     }
+    ]
+   },
+   {
+    "normalized_name": "msci korea",
+    "hedged": 0,
+    "members": [
+     {
+      "isin": "IE00B0M63391",
+      "name": "iShares MSCI Korea UCITS ETF USD (Dist)",
+      "cluster_id": 231
+     },
+     {
+      "isin": "LU0292100046",
+      "name": "Xtrackers MSCI Korea UCITS ETF 1C",
+      "cluster_id": 1309
+     },
+     {
+      "isin": "LU1900066975",
+      "name": "Amundi MSCI Korea UCITS ETF Acc",
+      "cluster_id": 231
      }
     ]
    },
@@ -3163,12 +3263,12 @@
      {
       "isin": "IE00089CF4V3",
       "name": "Xtrackers MSCI Next Generation Internet Innovation UCITS ETF 1D",
-      "cluster_id": 497
+      "cluster_id": 514
      },
      {
       "isin": "IE000XOQ9TK4",
       "name": "Xtrackers MSCI Next Generation Internet Innovation UCITS ETF 1C",
-      "cluster_id": 902
+      "cluster_id": 931
      }
     ]
    },
@@ -3179,12 +3279,12 @@
      {
       "isin": "IE0002LUYGW0",
       "name": "Invesco MSCI North America Swap UCITS ETF Acc",
-      "cluster_id": 399
+      "cluster_id": 413
      },
      {
       "isin": "IE00B14X4M10",
       "name": "iShares MSCI North America UCITS ETF USD (Dist)",
-      "cluster_id": 24
+      "cluster_id": 32
      }
     ]
    },
@@ -3195,12 +3295,49 @@
      {
       "isin": "LU0322252338",
       "name": "Xtrackers MSCI Pacific ex Japan Screened UCITS ETF 1C",
-      "cluster_id": 1310
+      "cluster_id": 1333
      },
      {
       "isin": "LU2755521270",
       "name": "Xtrackers MSCI Pacific ex Japan Screened UCITS ETF",
-      "cluster_id": 1423
+      "cluster_id": 1443
+     }
+    ]
+   },
+   {
+    "normalized_name": "msci saudi arabia capped",
+    "hedged": 0,
+    "members": [
+     {
+      "isin": "IE00BJ5JPJ87",
+      "name": "iShares MSCI Saudi Arabia Capped UCITS ETF USD (Dist)",
+      "cluster_id": 1124
+     },
+     {
+      "isin": "IE00BYYR0489",
+      "name": "iShares MSCI Saudi Arabia Capped UCITS ETF USD (Acc)",
+      "cluster_id": 1289
+     }
+    ]
+   },
+   {
+    "normalized_name": "msci taiwan",
+    "hedged": 0,
+    "members": [
+     {
+      "isin": "IE00B0M63623",
+      "name": "iShares MSCI Taiwan UCITS ETF USD (Dist)",
+      "cluster_id": 232
+     },
+     {
+      "isin": "LU0292109187",
+      "name": "Xtrackers MSCI Taiwan UCITS ETF 1C",
+      "cluster_id": 1324
+     },
+     {
+      "isin": "LU2928641757",
+      "name": "Xtrackers MSCI Taiwan UCITS ETF",
+      "cluster_id": 232
      }
     ]
    },
@@ -3211,12 +3348,12 @@
      {
       "isin": "IE00B1FZS574",
       "name": "iShares MSCI Turkey UCITS ETF USD (Dist)",
-      "cluster_id": 946
+      "cluster_id": 976
      },
      {
       "isin": "LU1900067601",
       "name": "Amundi MSCI Turkey UCITS ETF Acc",
-      "cluster_id": 1376
+      "cluster_id": 1400
      }
     ]
    },
@@ -3227,57 +3364,57 @@
      {
       "isin": "IE000FSN19U2",
       "name": "Amundi MSCI USA UCITS ETF Acc",
-      "cluster_id": 24
+      "cluster_id": 32
      },
      {
       "isin": "IE000FW16TX1",
       "name": "Xtrackers MSCI USA Swap II UCITS ETF 1D",
-      "cluster_id": 609
+      "cluster_id": 641
      },
      {
       "isin": "IE000IEGVMH6",
       "name": "Amundi MSCI USA UCITS ETF Dist",
-      "cluster_id": 24
+      "cluster_id": 32
      },
      {
       "isin": "IE000PDUVTF3",
       "name": "Xtrackers MSCI USA Swap II UCITS ETF 1C",
-      "cluster_id": 754
+      "cluster_id": 788
      },
      {
       "isin": "IE00B52SFT06",
       "name": "iShares MSCI USA UCITS ETF USD (Acc)",
-      "cluster_id": 978
+      "cluster_id": 1007
      },
      {
       "isin": "IE00B60SX170",
       "name": "Invesco MSCI USA UCITS ETF Acc",
-      "cluster_id": 24
+      "cluster_id": 32
      },
      {
       "isin": "IE00BJ0KDR00",
       "name": "Xtrackers MSCI USA UCITS ETF 1C",
-      "cluster_id": 24
+      "cluster_id": 32
      },
      {
       "isin": "IE00BK1PV445",
       "name": "Xtrackers MSCI USA UCITS ETF 1D",
-      "cluster_id": 24
+      "cluster_id": 32
      },
      {
       "isin": "IE00BK5LYT47",
       "name": "Invesco MSCI USA UCITS ETF Dist",
-      "cluster_id": 16
+      "cluster_id": 14
      },
      {
       "isin": "LU0274210672",
       "name": "Xtrackers MSCI USA Swap UCITS ETF 1C",
-      "cluster_id": 24
+      "cluster_id": 1305
      },
      {
       "isin": "LU2581375073",
       "name": "Xtrackers MSCI USA Swap UCITS ETF 1D",
-      "cluster_id": 24
+      "cluster_id": 32
      }
     ]
    },
@@ -3288,12 +3425,12 @@
      {
       "isin": "IE00098YDEH5",
       "name": "Amundi MSCI USA ESG Broad Transition UCITS ETF EUR Hedged Acc",
-      "cluster_id": 516
+      "cluster_id": 536
      },
      {
       "isin": "IE000MC1J5C5",
       "name": "Amundi MSCI USA ESG Broad Transition UCITS ETF EUR Hedged Dist",
-      "cluster_id": 708
+      "cluster_id": 742
      }
     ]
    },
@@ -3304,12 +3441,12 @@
      {
       "isin": "IE0008TKP6O7",
       "name": "Amundi MSCI USA ESG Leaders Extra UCITS ETF DR – USD (D)",
-      "cluster_id": 508
+      "cluster_id": 528
      },
      {
       "isin": "IE000VML2GZ3",
       "name": "Amundi MSCI USA ESG Leaders Extra UCITS ETF DR - USD",
-      "cluster_id": 856
+      "cluster_id": 889
      }
     ]
    },
@@ -3323,6 +3460,11 @@
       "cluster_id": 6
      },
      {
+      "isin": "IE00074AN9F4",
+      "name": "Xtrackers MSCI World II UCITS ETF 1C",
+      "cluster_id": 493
+     },
+     {
       "isin": "IE000CNSFAR2",
       "name": "Amundi MSCI World UCITS ETF DR - USD (D)",
       "cluster_id": 6
@@ -3330,7 +3472,12 @@
      {
       "isin": "IE000K8VMPE9",
       "name": "Invesco MSCI World UCITS ETF Dist",
-      "cluster_id": 671
+      "cluster_id": 704
+     },
+     {
+      "isin": "IE000NEAXUF2",
+      "name": "Xtrackers MSCI World II UCITS ETF 1D",
+      "cluster_id": 761
      },
      {
       "isin": "IE00B0M62Q58",
@@ -3375,18 +3522,66 @@
     ]
    },
    {
+    "normalized_name": "msci world ex usa targeted exclusions",
+    "hedged": 0,
+    "members": [
+     {
+      "isin": "IE000BIAEFK9",
+      "name": "iShares MSCI World ex-USA Targeted Exclusions UCITS ETF USD (Acc)",
+      "cluster_id": 566
+     },
+     {
+      "isin": "IE000LO0ABS7",
+      "name": "iShares MSCI World ex-USA Targeted Exclusions UCITS ETF USD (Dist)",
+      "cluster_id": 728
+     }
+    ]
+   },
+   {
+    "normalized_name": "msci world high dividend",
+    "hedged": 0,
+    "members": [
+     {
+      "isin": "IE000CSAB899",
+      "name": "iShares MSCI World High Dividend UCITS ETF USD (Acc)",
+      "cluster_id": 594
+     },
+     {
+      "isin": "IE000ME2TD58",
+      "name": "iShares MSCI World High Dividend UCITS ETF USD (Dist)",
+      "cluster_id": 743
+     }
+    ]
+   },
+   {
+    "normalized_name": "msci world imi",
+    "hedged": 0,
+    "members": [
+     {
+      "isin": "IE000AOK2013",
+      "name": "iShares MSCI World IMI UCITS ETF USD (Acc)",
+      "cluster_id": 553
+     },
+     {
+      "isin": "IE000X1GW0A7",
+      "name": "Xtrackers MSCI World IMI UCITS ETF 1C",
+      "cluster_id": 912
+     }
+    ]
+   },
+   {
     "normalized_name": "msci world industrials",
     "hedged": 0,
     "members": [
      {
       "isin": "IE000VCTBRW6",
       "name": "Xtrackers MSCI World Industrials UCITS ETF 1D",
-      "cluster_id": 850
+      "cluster_id": 881
      },
      {
       "isin": "IE00BM67HV82",
       "name": "Xtrackers MSCI World Industrials UCITS ETF 1C",
-      "cluster_id": 1173
+      "cluster_id": 1191
      }
     ]
    },
@@ -3397,17 +3592,17 @@
      {
       "isin": "IE000T849B39",
       "name": "Xtrackers MSCI World Information Technology UCITS ETF 1D",
-      "cluster_id": 810
+      "cluster_id": 845
      },
      {
       "isin": "IE00BM67HT60",
       "name": "Xtrackers MSCI World Information Technology UCITS ETF 1C",
-      "cluster_id": 123
+      "cluster_id": 132
      },
      {
       "isin": "LU0533033667",
       "name": "Amundi MSCI World Information Technology UCITS ETF EUR Acc",
-      "cluster_id": 123
+      "cluster_id": 132
      }
     ]
    },
@@ -3418,22 +3613,22 @@
      {
       "isin": "IE000I9HGDZ3",
       "name": "Xtrackers MSCI World Screened UCITS ETF 1C",
-      "cluster_id": 643
+      "cluster_id": 678
      },
      {
       "isin": "IE00BCHWNQ94",
       "name": "Xtrackers MSCI World Screened UCITS ETF 1D",
-      "cluster_id": 114
+      "cluster_id": 123
      },
      {
       "isin": "IE00BFNM3J75",
       "name": "iShares MSCI World Screened UCITS ETF USD (Acc)",
-      "cluster_id": 114
+      "cluster_id": 123
      },
      {
       "isin": "IE00BFNM3K80",
       "name": "iShares MSCI World Screened UCITS ETF USD (Dist)",
-      "cluster_id": 114
+      "cluster_id": 123
      }
     ]
    },
@@ -3444,27 +3639,27 @@
      {
       "isin": "IE000F354Q61",
       "name": "Xtrackers MSCI World Small Cap UCITS ETF 1C",
-      "cluster_id": 599
+      "cluster_id": 629
      },
      {
       "isin": "IE000ISS8DB2",
       "name": "Xtrackers MSCI World Small Cap UCITS ETF 1D",
-      "cluster_id": 201
+      "cluster_id": 206
      },
      {
       "isin": "IE000SU1VJ03",
       "name": "SPDR MSCI World Small Cap UCITS ETF (Dist)",
-      "cluster_id": 214
+      "cluster_id": 220
      },
      {
       "isin": "IE00BCBJG560",
       "name": "SPDR MSCI World Small Cap UCITS ETF",
-      "cluster_id": 214
+      "cluster_id": 220
      },
      {
       "isin": "IE00BF4RFH31",
       "name": "iShares MSCI World Small Cap UCITS ETF USD (Acc)",
-      "cluster_id": 201
+      "cluster_id": 206
      }
     ]
    },
@@ -3475,12 +3670,12 @@
      {
       "isin": "IE000ME8PWJ4",
       "name": "Xtrackers MSCI World Utilities UCITS ETF 1D",
-      "cluster_id": 709
+      "cluster_id": 744
      },
      {
       "isin": "IE00BM67HQ30",
       "name": "Xtrackers MSCI World Utilities UCITS ETF 1C",
-      "cluster_id": 1170
+      "cluster_id": 1188
      }
     ]
    },
@@ -3491,52 +3686,52 @@
      {
       "isin": "IE000472H9T4",
       "name": "Xtrackers Nasdaq 100 Swap UCITS ETF 1C",
-      "cluster_id": 88
+      "cluster_id": 97
      },
      {
       "isin": "IE000EXUE0G2",
       "name": "Xtrackers Nasdaq 100 Swap UCITS ETF 1D",
-      "cluster_id": 88
+      "cluster_id": 97
      },
      {
       "isin": "IE000RUF4QN8",
       "name": "Invesco NASDAQ-100 Swap UCITS ETF Dist",
-      "cluster_id": 88
+      "cluster_id": 97
      },
      {
       "isin": "IE000XC52910",
       "name": "Xtrackers NASDAQ 100 UCITS ETF 1D",
-      "cluster_id": 889
+      "cluster_id": 919
      },
      {
       "isin": "IE00B53SZB19",
       "name": "iShares NASDAQ 100 UCITS ETF USD (Acc)",
-      "cluster_id": 110
+      "cluster_id": 117
      },
      {
       "isin": "IE00BMFKG444",
       "name": "Xtrackers NASDAQ 100 UCITS ETF 1C",
-      "cluster_id": 31
+      "cluster_id": 36
      },
      {
       "isin": "IE00BNRQM384",
       "name": "Invesco NASDAQ-100 Swap UCITS ETF Acc",
-      "cluster_id": 110
+      "cluster_id": 117
      },
      {
       "isin": "LU1681038243",
       "name": "Amundi NASDAQ-100 UCITS ETF - EUR (C)",
-      "cluster_id": 31
+      "cluster_id": 1376
      },
      {
       "isin": "LU1829221024",
       "name": "Amundi Nasdaq-100 II UCITS ETF Acc",
-      "cluster_id": 31
+      "cluster_id": 36
      },
      {
       "isin": "LU2197908721",
       "name": "Amundi Nasdaq-100 II UCITS ETF Dist",
-      "cluster_id": 31
+      "cluster_id": 36
      }
     ]
    },
@@ -3547,91 +3742,27 @@
      {
       "isin": "IE0005RKXDO7",
       "name": "iShares € Overnight Rate Swap UCITS ETF",
-      "cluster_id": 446
+      "cluster_id": 463
      },
      {
       "isin": "LU0290358497",
       "name": "Xtrackers II EUR Overnight Rate Swap UCITS ETF 1C",
-      "cluster_id": 1
+      "cluster_id": 2
      },
      {
       "isin": "LU0321464652",
       "name": "Xtrackers II GBP Overnight Rate Swap UCITS ETF 1D",
-      "cluster_id": 1305
+      "cluster_id": 1328
      },
      {
       "isin": "LU0321465469",
       "name": "Xtrackers II USD Overnight Rate Swap UCITS ETF 1C",
-      "cluster_id": 12
+      "cluster_id": 24
      },
      {
       "isin": "LU0335044896",
       "name": "Xtrackers II EUR Overnight Rate Swap UCITS ETF 1D",
-      "cluster_id": 1
-     }
-    ]
-   },
-   {
-    "normalized_name": "overnight return",
-    "hedged": 0,
-    "members": [
-     {
-      "isin": "FR0010510800",
-      "name": "Amundi EUR Overnight Return UCITS ETF Acc",
-      "cluster_id": 1
-     },
-     {
-      "isin": "IE000YPOHA39",
-      "name": "Invesco EUR Overnight Return Swap UCITS ETF Acc",
-      "cluster_id": 919
-     }
-    ]
-   },
-   {
-    "normalized_name": "pictet ai enhanced european equity",
-    "hedged": 0,
-    "members": [
-     {
-      "isin": "IE0007Z19996",
-      "name": "Pictet AI Enhanced European Equity UCITS ETF - Class EUR Dist",
-      "cluster_id": 493
-     },
-     {
-      "isin": "IE000XFUFRR4",
-      "name": "Pictet AI Enhanced European Equity UCITS ETF - Class EUR Acc",
-      "cluster_id": 892
-     }
-    ]
-   },
-   {
-    "normalized_name": "pictet ai enhanced world equity",
-    "hedged": 0,
-    "members": [
-     {
-      "isin": "IE00043ZI3D8",
-      "name": "Pictet AI Enhanced World Equity UCITS ETF - Class USD Dist",
-      "cluster_id": 424
-     },
-     {
-      "isin": "IE000JBZXFH0",
-      "name": "Pictet AI Enhanced World Equity UCITS ETF - Class USD Acc",
-      "cluster_id": 656
-     }
-    ]
-   },
-   {
-    "normalized_name": "pictet ai enhanced world ex us equity",
-    "hedged": 0,
-    "members": [
-     {
-      "isin": "IE000MS76E73",
-      "name": "Pictet AI Enhanced World ex US Equity UCITS ETF - Class USD Acc",
-      "cluster_id": 717
-     },
-     {
-      "isin": "IE000RYWBSX8",
-      "name": "Pictet AI Enhanced World ex US Equity UCITS ETF - Class USD Dist",
-      "cluster_id": 796
+      "cluster_id": 2
      }
     ]
    },
@@ -3642,17 +3773,17 @@
      {
       "isin": "IE0007Y8Y157",
       "name": "VanEck Quantum Computing UCITS ETF",
-      "cluster_id": 491
+      "cluster_id": 509
      },
      {
       "isin": "IE000C6ITGC8",
       "name": "iShares Quantum Computing UCITS ETF USD (Acc)",
-      "cluster_id": 549
+      "cluster_id": 577
      },
      {
       "isin": "IE000W8WMSL2",
       "name": "WisdomTree Quantum Computing UCITS ETF - USD Acc",
-      "cluster_id": 867
+      "cluster_id": 901
      }
     ]
    },
@@ -3663,12 +3794,12 @@
      {
       "isin": "IE000UYVEVN3",
       "name": "SPDR S&P 400 U.S. Mid Cap UCITS ETF (Dist)",
-      "cluster_id": 838
+      "cluster_id": 225
      },
      {
       "isin": "IE00B4YBJ215",
       "name": "SPDR S&P 400 U.S. Mid Cap UCITS ETF (Acc)",
-      "cluster_id": 976
+      "cluster_id": 1005
      }
     ]
    },
@@ -3679,77 +3810,77 @@
      {
       "isin": "IE000FO05UG4",
       "name": "Xtrackers S&P 500 Swap II UCITS ETF 1D",
-      "cluster_id": 8
+      "cluster_id": 10
      },
      {
       "isin": "IE000HY30YW6",
       "name": "Xtrackers S&P 500 Swap II UCITS ETF 1C",
-      "cluster_id": 8
+      "cluster_id": 10
      },
      {
       "isin": "IE000XZSV718",
       "name": "SPDR S&P 500 UCITS ETF (Acc)",
-      "cluster_id": 16
+      "cluster_id": 14
      },
      {
       "isin": "IE000Z9SJA06",
       "name": "Xtrackers S&P 500 UCITS ETF 4C",
-      "cluster_id": 8
+      "cluster_id": 10
      },
      {
       "isin": "IE00B3XXRP09",
       "name": "Vanguard S&P 500 UCITS ETF - (USD) Dist",
-      "cluster_id": 16
+      "cluster_id": 14
      },
      {
       "isin": "IE00B3YCGJ38",
       "name": "Invesco S&P 500 UCITS ETF Acc",
-      "cluster_id": 16
+      "cluster_id": 14
      },
      {
       "isin": "IE00B6YX5C33",
       "name": "SPDR S&P 500 UCITS ETF (Dist)",
-      "cluster_id": 8
+      "cluster_id": 10
      },
      {
       "isin": "IE00BFMXXD54",
       "name": "Vanguard S&P 500 UCITS ETF - (USD) Acc",
-      "cluster_id": 16
+      "cluster_id": 14
      },
      {
       "isin": "IE00BMTX1Y45",
       "name": "iShares S&P 500 Swap UCITS ETF USD (Acc)",
-      "cluster_id": 8
+      "cluster_id": 10
      },
      {
       "isin": "IE00BYML9W36",
       "name": "Invesco S&P 500 UCITS ETF Dist",
-      "cluster_id": 8
+      "cluster_id": 10
      },
      {
       "isin": "LU0490618542",
       "name": "Xtrackers S&P 500 Swap UCITS ETF 1C",
-      "cluster_id": 8
+      "cluster_id": 10
      },
      {
       "isin": "LU0496786574",
       "name": "Amundi S&P 500 II UCITS ETF EUR Dist",
-      "cluster_id": 8
+      "cluster_id": 10
      },
      {
       "isin": "LU0496786657",
       "name": "Amundi S&P 500 II UCITS ETF USD Dist",
-      "cluster_id": 16
+      "cluster_id": 14
      },
      {
       "isin": "LU1681048804",
       "name": "Amundi S&P 500 UCITS ETF - EUR (C)",
-      "cluster_id": 8
+      "cluster_id": 10
      },
      {
       "isin": "LU2009147757",
       "name": "Xtrackers S&P 500 Swap UCITS ETF 1D",
-      "cluster_id": 8
+      "cluster_id": 10
      }
     ]
    },
@@ -3780,7 +3911,7 @@
      {
       "isin": "IE000MLMNYS0",
       "name": "iShares S&P 500 Equal Weight UCITS ETF USD (Acc)",
-      "cluster_id": 207
+      "cluster_id": 212
      },
      {
       "isin": "IE00BLNMYC90",
@@ -3790,7 +3921,7 @@
      {
       "isin": "IE00BM8QRY62",
       "name": "Invesco S&P 500 Equal Weight UCITS ETF Dist",
-      "cluster_id": 207
+      "cluster_id": 212
      },
      {
       "isin": "IE00BNGJJT35",
@@ -3811,12 +3942,12 @@
      {
       "isin": "IE000KG7KXI7",
       "name": "Franklin S&P 500 Financials UCITS ETF",
-      "cluster_id": 678
+      "cluster_id": 711
      },
      {
       "isin": "IE000MNNJDT4",
       "name": "Amundi S&P 500 Financials UCITS ETF Acc",
-      "cluster_id": 714
+      "cluster_id": 750
      }
     ]
    },
@@ -3827,12 +3958,12 @@
      {
       "isin": "IE00BMDPBZ72",
       "name": "Franklin S&P 500 Paris Aligned Climate UCITS ETF",
-      "cluster_id": 1192
+      "cluster_id": 1210
      },
      {
       "isin": "IE00BMXC7V63",
       "name": "iShares S&P 500 Paris-Aligned Climate UCITS ETF USD (Acc)",
-      "cluster_id": 1207
+      "cluster_id": 1224
      }
     ]
    },
@@ -3843,12 +3974,12 @@
      {
       "isin": "IE0006FAD976",
       "name": "Franklin S&P 500 Screened UCITS ETF (Acc)",
-      "cluster_id": 461
+      "cluster_id": 476
      },
      {
       "isin": "IE000KXCEXR3",
       "name": "Amundi S&P 500 Screened UCITS ETF - Acc",
-      "cluster_id": 682
+      "cluster_id": 58
      }
     ]
    },
@@ -3859,12 +3990,12 @@
      {
       "isin": "LU2903252349",
       "name": "Scalable MSCI AC World Xtrackers UCITS ETF 1C",
-      "cluster_id": 227
+      "cluster_id": 236
      },
      {
       "isin": "LU3444998531",
-      "name": "Scalable MSCI AC World Xtrackers UCITS ETF",
-      "cluster_id": 1478
+      "name": "Scalable MSCI AC World Xtrackers UCITS ETF 1D",
+      "cluster_id": 1484
      }
     ]
    },
@@ -3875,12 +4006,12 @@
      {
       "isin": "LU1617164998",
       "name": "Amundi EUR Short Term High Yield Corporate Bond ESG UCITS ETF Dist",
-      "cluster_id": 1352
+      "cluster_id": 94
      },
      {
       "isin": "LU3277835305",
       "name": "Amundi EUR Short Term High Yield Corporate Bond ESG UCITS ETF Acc",
-      "cluster_id": 1466
+      "cluster_id": 1469
      }
     ]
    },
@@ -3891,12 +4022,12 @@
      {
       "isin": "IE00BKTLJB70",
       "name": "iShares Smart City Infrastructure UCITS ETF USD (Dist)",
-      "cluster_id": 1136
+      "cluster_id": 1153
      },
      {
       "isin": "IE00BKTLJC87",
       "name": "iShares Smart City Infrastructure UCITS ETF USD (Acc)",
-      "cluster_id": 1137
+      "cluster_id": 1154
      }
     ]
    },
@@ -3907,12 +4038,12 @@
      {
       "isin": "LU1190417599",
       "name": "Amundi Smart Overnight Return UCITS ETF Acc",
-      "cluster_id": 1340
+      "cluster_id": 1364
      },
      {
       "isin": "LU2082999306",
       "name": "Amundi Smart Overnight Return UCITS ETF Dist",
-      "cluster_id": 1
+      "cluster_id": 2
      }
     ]
    },
@@ -3923,37 +4054,37 @@
      {
       "isin": "IE00003M6Z62",
       "name": "Xtrackers Stoxx Europe 600 II UCITS ETF 1C",
-      "cluster_id": 361
+      "cluster_id": 373
      },
      {
       "isin": "IE0000QMH1B4",
       "name": "Xtrackers STOXX Europe 600 II UCITS ETF 1D",
-      "cluster_id": 368
+      "cluster_id": 380
      },
      {
       "isin": "IE0004YCLDW1",
       "name": "iShares STOXX Europe 600 UCITS ETF EUR (Dist)",
-      "cluster_id": 431
+      "cluster_id": 450
      },
      {
       "isin": "IE000XSFZL82",
       "name": "iShares STOXX Europe 600 UCITS ETF EUR (Acc)",
-      "cluster_id": 903
+      "cluster_id": 932
      },
      {
       "isin": "IE00B60SWW18",
       "name": "Invesco STOXX Europe 600 UCITS ETF Acc",
-      "cluster_id": 4
+      "cluster_id": 3
      },
      {
       "isin": "LU0328475792",
       "name": "Xtrackers Stoxx Europe 600 UCITS ETF 1C",
-      "cluster_id": 4
+      "cluster_id": 3
      },
      {
       "isin": "LU2581375156",
       "name": "Xtrackers Stoxx Europe 600 UCITS ETF 1D",
-      "cluster_id": 4
+      "cluster_id": 3
      }
     ]
    },
@@ -3964,12 +4095,12 @@
      {
       "isin": "DE000A0F5UJ7",
       "name": "iShares STOXX Europe 600 Banks UCITS ETF (DE)",
-      "cluster_id": 77
+      "cluster_id": 82
      },
      {
       "isin": "DE000A2QP4K7",
       "name": "iShares STOXX Europe 600 Banks UCITS ETF (DE) EUR (Acc)",
-      "cluster_id": 334
+      "cluster_id": 348
      }
     ]
    },
@@ -3980,12 +4111,12 @@
      {
       "isin": "IE000JJQ6248",
       "name": "Fidelity Sustainable USD Corporate Bond Paris-Aligned Multifactor UCITS ETF INC-USD",
-      "cluster_id": 202
+      "cluster_id": 207
      },
      {
       "isin": "IE000VQZQ963",
       "name": "Fidelity Sustainable EUR Corporate Bond Paris-Aligned Multifactor UCITS ETF INC-EUR",
-      "cluster_id": 38
+      "cluster_id": 37
      }
     ]
    },
@@ -3996,12 +4127,12 @@
      {
       "isin": "IE0005B8WVT6",
       "name": "VanEck Sustainable Future of Food UCITS ETF",
-      "cluster_id": 438
+      "cluster_id": 456
      },
      {
       "isin": "IE00BLRPQH31",
       "name": "Rize Sustainable Future of Food UCITS ETF",
-      "cluster_id": 1162
+      "cluster_id": 1180
      }
     ]
    },
@@ -4012,12 +4143,12 @@
      {
       "isin": "IE000ARLR807",
       "name": "Fidelity Sustainable USD High Yield Bond Paris-Aligned Multifactor UCITS ETF INC-USD",
-      "cluster_id": 534
+      "cluster_id": 555
      },
      {
       "isin": "IE000HDEYKM3",
       "name": "Fidelity Sustainable EUR High Yield Bond Paris-Aligned Multifactor UCITS ETF INC-EUR",
-      "cluster_id": 631
+      "cluster_id": 666
      }
     ]
    },
@@ -4028,28 +4159,12 @@
      {
       "isin": "IE00B42WWV65",
       "name": "Vanguard U.K. Gilt UCITS ETF - (GBP) Dist",
-      "cluster_id": 228
+      "cluster_id": 237
      },
      {
       "isin": "IE00BH04GW44",
       "name": "Vanguard U.K. Gilt UCITS ETF - (GBP) Acc",
-      "cluster_id": 1095
-     }
-    ]
-   },
-   {
-    "normalized_name": "u s treasury 1 3 year bond",
-    "hedged": 0,
-    "members": [
-     {
-      "isin": "IE000GU6MFI0",
-      "name": "Vanguard U.S. Treasury 1-3 Year Bond UCITS ETF - (USD) Distributing",
-      "cluster_id": 623
-     },
-     {
-      "isin": "IE000H3Q3AF6",
-      "name": "Vanguard U.S. Treasury 1-3 Year Bond UCITS ETF - (USD) Accumulating",
-      "cluster_id": 629
+      "cluster_id": 1111
      }
     ]
    },
@@ -4060,44 +4175,12 @@
      {
       "isin": "IE000M6STPW4",
       "name": "Vanguard U.S. Treasury 1-3 Year Bond UCITS ETF - EUR Hedged Distributing",
-      "cluster_id": 704
+      "cluster_id": 738
      },
      {
       "isin": "IE000TAV7246",
       "name": "Vanguard U.S. Treasury 1-3 Year Bond UCITS ETF - EUR Hedged Accumulating",
-      "cluster_id": 813
-     }
-    ]
-   },
-   {
-    "normalized_name": "u s treasury 3 7 year bond",
-    "hedged": 0,
-    "members": [
-     {
-      "isin": "IE000128BSS1",
-      "name": "Vanguard U.S. Treasury 3-7 Year Bond UCITS ETF - (USD) Distributing",
-      "cluster_id": 373
-     },
-     {
-      "isin": "IE000VZ8BBU9",
-      "name": "Vanguard U.S. Treasury 3-7 Year Bond UCITS ETF - (USD) Accumulating",
-      "cluster_id": 860
-     }
-    ]
-   },
-   {
-    "normalized_name": "u s treasury 7 10 year bond",
-    "hedged": 0,
-    "members": [
-     {
-      "isin": "IE000U882CN5",
-      "name": "Vanguard U.S. Treasury 7-10 Year Bond UCITS ETF - (USD) Distributing",
-      "cluster_id": 827
-     },
-     {
-      "isin": "IE000UXDT343",
-      "name": "Vanguard U.S. Treasury 7-10 Year Bond UCITS ETF - (USD) Accumulating",
-      "cluster_id": 837
+      "cluster_id": 848
      }
     ]
    },
@@ -4108,17 +4191,17 @@
      {
       "isin": "IE000RHYOR04",
       "name": "iShares € Ultrashort Bond UCITS ETF EUR (Acc)",
-      "cluster_id": 1
+      "cluster_id": 7
      },
      {
       "isin": "IE00BCRY6227",
       "name": "iShares $ Ultrashort Bond UCITS ETF USD (Dist)",
-      "cluster_id": 12
+      "cluster_id": 24
      },
      {
       "isin": "IE00BCRY6557",
       "name": "iShares € Ultrashort Bond UCITS ETF EUR (Dist)",
-      "cluster_id": 1
+      "cluster_id": 7
      }
     ]
    },
@@ -4129,12 +4212,60 @@
      {
       "isin": "IE0002PGSLZ5",
       "name": "Xtrackers US Equity Enhanced Active UCITS ETF 1C",
-      "cluster_id": 401
+      "cluster_id": 415
      },
      {
       "isin": "IE0009VWHAE6",
       "name": "iShares US Equity Enhanced Active UCITS ETF USD (Acc)",
-      "cluster_id": 521
+      "cluster_id": 543
+     }
+    ]
+   },
+   {
+    "normalized_name": "us treasury bond 1 3 year",
+    "hedged": 0,
+    "members": [
+     {
+      "isin": "IE00BF2FNG46",
+      "name": "Invesco US Treasury Bond 1-3 Year UCITS ETF Dist",
+      "cluster_id": 122
+     },
+     {
+      "isin": "IE00BF2FNH52",
+      "name": "Invesco US Treasury Bond 1-3 Year UCITS ETF Acc",
+      "cluster_id": 46
+     }
+    ]
+   },
+   {
+    "normalized_name": "us treasury bond 3 7 year",
+    "hedged": 0,
+    "members": [
+     {
+      "isin": "IE00BF2FNQ44",
+      "name": "Invesco US Treasury Bond 3-7 Year UCITS ETF Dist",
+      "cluster_id": 265
+     },
+     {
+      "isin": "IE00BF2FNR50",
+      "name": "Invesco US Treasury Bond 3-7 Year UCITS ETF Acc",
+      "cluster_id": 38
+     }
+    ]
+   },
+   {
+    "normalized_name": "us treasury bond 7 10 year",
+    "hedged": 0,
+    "members": [
+     {
+      "isin": "IE00BF2FN646",
+      "name": "Invesco US Treasury Bond 7-10 Year UCITS ETF Dist",
+      "cluster_id": 264
+     },
+     {
+      "isin": "IE00BF2FN752",
+      "name": "Invesco US Treasury Bond 7-10 Year UCITS ETF Acc",
+      "cluster_id": 34
      }
     ]
    },
@@ -4145,12 +4276,12 @@
      {
       "isin": "IE0008RX29L5",
       "name": "Invesco Wind Energy UCITS ETF Acc",
-      "cluster_id": 507
+      "cluster_id": 527
      },
      {
       "isin": "IE000JNHCBM6",
       "name": "Global X Wind Energy UCITS ETF USD Accumulating",
-      "cluster_id": 662
+      "cluster_id": 696
      }
     ]
    },
@@ -4161,7 +4292,7 @@
      {
       "isin": "IE00094GSCQ4",
       "name": "Xtrackers World Equity Enhanced Active UCITS ETF 1C",
-      "cluster_id": 514
+      "cluster_id": 533
      },
      {
       "isin": "IE000D8XC064",
@@ -4171,7 +4302,7 @@
      {
       "isin": "IE000SUZX5N6",
       "name": "Amundi World Equity Enhanced Active UCITS ETF Acc",
-      "cluster_id": 808
+      "cluster_id": 841
      }
     ]
    },
@@ -4182,12 +4313,12 @@
      {
       "isin": "IE0006HLR5N4",
       "name": "iShares World Equity High Income Active UCITS ETF EUR Hedged (Dist)",
-      "cluster_id": 467
+      "cluster_id": 483
      },
      {
       "isin": "IE000EB0LQO5",
       "name": "iShares World Equity High Income Active UCITS ETF EUR Hedged (Acc)",
-      "cluster_id": 585
+      "cluster_id": 615
      }
     ]
    },
@@ -4198,12 +4329,12 @@
      {
       "isin": "LU2859297330",
       "name": "Xtrackers World Small Cap Green Tech Innovators UCITS ETF 1C",
-      "cluster_id": 1425
+      "cluster_id": 1445
      },
      {
       "isin": "LU3456232217",
       "name": "Xtrackers World Small Cap Green Tech Innovators UCITS ETF 1D",
-      "cluster_id": 1480
+      "cluster_id": 1487
      }
     ]
    }
